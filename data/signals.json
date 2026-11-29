@@ -12644,6 +12644,24 @@
       "pub_date": "Mon, 31 Jan 2022 08:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-11-29T06:47:16.576054+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Record number of incidents and damage from cargo theft in summer - Warehouse Totaal",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHpOOUpST1ZBSXAxMnNOeVV4YU51eTk3dkNYckJlWVRaZFhJYVJGOVVGT1loUWlFb0FmQW92TTRRV2xYdENPR1djc1dLQkJZRERZYVNrWFo4LXZFYVZzSFl5WXRPT3NERW9zdm5UMVgxWjd0MjFlejVwMUZpTHJsN0JmM21xOG1CSllHd0oyY01jVmxua2E2UXg4Z1RmQ1Axc3EyM01mMA?oc=5",
+      "source": "Warehouse Totaal",
+      "pub_date": "Tue, 08 Oct 2024 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-11-29T20:15:03.233853+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Lieferkettensorgfaltspflichtengesetz - AWO Köln",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yMTdkYXVNVVNaSFA5R3RPLV9ZemJZUFplaWotalBXa0Z6NUtlTTBhM2xrSEVPWGJ3ZUtSMllJSFdEbi1TRmNuRnRKbERhaDdyUzhyUUcwTXZFRXJubERaaUhRTnpCVEFwbjVQMA?oc=5",
+      "source": "AWO Köln",
+      "pub_date": "Fri, 15 Dec 2023 14:31:54 GMT",
+      "severity": "low",
+      "found_at": "2026-11-29T20:15:03.233853+00:00"
     }
   ],
   "runs": [
@@ -13876,6 +13894,11 @@
       "timestamp": "2026-11-29T06:47:16.576054+00:00",
       "new_signals": 4,
       "total_signals": 1405
+    },
+    {
+      "timestamp": "2026-11-29T20:15:03.233853+00:00",
+      "new_signals": 2,
+      "total_signals": 1407
     }
   ]
 }
