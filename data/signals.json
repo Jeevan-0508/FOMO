@@ -12608,6 +12608,42 @@
       "pub_date": "Mon, 02 Dec 2024 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-11-28T19:48:07.256002+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "16 trucking companies filed for bankruptcy amid high diesel prices: Report - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXlXeDhLQnU2RmpkR2I1ZlhMeDdQanNWZFVhN1gwRFdwdU4zNnlkTnA3dXY2aHBMaEw2a2RWOWJMVDZabkY4MUxGZWhJUGNoQnp2UnRFSk5lU1BMaE9lbTFtQUtmOUNGanBUV3dHVERVWTRYb3JQRDBZaHk0MGhOSEN5LWhyRmo5SFdwRnJDUEZrdGFLNkdLelZvOFF1RVNZLWUxOTZR?oc=5",
+      "source": "Yahoo Finance",
+      "pub_date": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-11-29T06:47:16.576054+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Insolvenzen: Keine Branche trifft es häufiger als Verkehr und Lagerei - TRANSPORT - die Zeitung für den Güterverkehr",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSTdQbk8zMXpQMUJ3eEVqWTlHVU1LMWRPcy1OUU1MaTNQNENyZVFBbTZHc0VNRUhDM016S3Y1ZEtDbW9sX0tJdy1BV0JETjhFM191VlZMTmIxbjRSQnRCVlR5YUZrRTg5R0pwZG1VWnpuckcyZm5FZTU4WGtVZWlyZkdhX1BTV0NPeVVXbWxzdFRZd3RGTmJTM3h3WDFtazRtbUZNa1pHaUVVTTNxc1lZcGhZSWI?oc=5",
+      "source": "TRANSPORT - die Zeitung für den Güterverkehr",
+      "pub_date": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-11-29T06:47:16.576054+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Inside ESG & Compliance – the scope of buying into liability risks under ESG laws in Germany - Taylor Wessing",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcFAzd3BPbGpxTlVOZ3ZRUkcyRGhiclNUZkpGek1pRk4tZ1VUZy00X2FPMl9JcTE0QmtfQ1ZWeG5kaURaTVYyeTM5cVRVdTRvWG5oaVFzQzItc2R5R09hNU1teFFYQXJ6MEYwSHhXbF9sdnE5VVFmOUo3R0R4cUZZT1lTSGNtZ2pQNUZFeWFLbTVjRjUxVVhhRndTcWFweG42VVJSMlZES1owOVdYaFVpNVk2anpfZWluRmtRdlViWWVvek5QMm9qRFB3?oc=5",
+      "source": "Taylor Wessing",
+      "pub_date": "Thu, 30 Sep 2021 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-11-29T06:47:16.576054+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Siemens Gamesa CEO: Wind Power Supply Chain Disruption Not a Short-term Affair - Offshore Engineer Magazine",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlBwTnluTEhMd2NHS2p2Qnd4S2FVclA4LUpFLTF4U2JCWTNDNnkwb2RZX0RMazkzaWlnWmFuQUZEYWl5dzl4RnRzQjF0VUZXbHpTYldoM1dYTHgwY0NwVnFjS19OVEFtek9sbUtsRjBaY3EtUzlVUlQzNEZoLURYTE13SkZ0QURSMFV2dUgwcnFvamxYOUZqNnVIdjZ6dV9Qb284emJROXpPYVZyLXVOT3JNclRpdw?oc=5",
+      "source": "Offshore Engineer Magazine",
+      "pub_date": "Mon, 31 Jan 2022 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-11-29T06:47:16.576054+00:00"
     }
   ],
   "runs": [
@@ -13835,6 +13871,11 @@
       "timestamp": "2026-11-28T19:48:07.256002+00:00",
       "new_signals": 5,
       "total_signals": 1401
+    },
+    {
+      "timestamp": "2026-11-29T06:47:16.576054+00:00",
+      "new_signals": 4,
+      "total_signals": 1405
     }
   ]
 }
