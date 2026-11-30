@@ -12662,6 +12662,33 @@
       "pub_date": "Fri, 15 Dec 2023 14:31:54 GMT",
       "severity": "low",
       "found_at": "2026-11-29T20:15:03.233853+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "AXISCADES to liquidate German subsidiary add-solution, exits automotive engineering - ET Manufacturing",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSVN0eVhETFllS3JNY0NwQThhTHRqWERMVzVCc0I5d0MySEsxdzFQVWF0YW5GYW9CWG1iaVZCQjNZbUxsRWUwWnpZeWcxa1JKMUt6YzdhVTFURS01M2xybllEVXRzRHd2MjM3NFk3QVZwRGIyZlJaZENkUjZGa0VhUEhJdVlqTGU1d09oSTVxMHVJcEhqOGIxbVMtZ1QzaktuczhrRURMWGxvRUtTcW1sbmJhOENwaldZS2h4SEYtc3pHcFRFd2hZWTFiLTRhYnRmRjBySE5EOXBLcnRwd1Q1alIxVG04V3k4eHZzbVZ1Yi3SAfYBQVVfeXFMUGk1N0xkWGdlNFpNNVFJb3BmcjlEXzAtSkVxMlAtUHo3V2FRNVBsZXFvd2hfcXRXby0tdUVWZVdYS3pRcTdDWmZ3a2lHLW1fMnRpTV9kR1RidDFrMFRIVDE0RHd0ZHRsZGRwTEtRX1dqTll5VFdNOWhfZndlMVdEZFRNa1g1TXFVZTIzZGNkbXhyWFh5b0xxXzd0cWNFSklBaWdjcWwyN2VQWjFmRHEza01EOTNtQkJnQUJrM2FuYThZbnZacS1qRm1xR1ZVb2YxQVNtc0tKaExtUTZfTWl5ZG1QS3Q5OXJmRHUyQXE1WWMyRmhVNlVn?oc=5",
+      "source": "ET Manufacturing",
+      "pub_date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-11-30T07:30:43.092307+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Supply Chain Act: How best to prepare now - Roland Berger",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPajl2NWpsME9GMThiSmU0WENXdFlUTDFrVWVYQWxZUTZnZE9OMmFYTWRyVzV4WnFZUUNxeWh6WWhwa1Q1TDRMRUh2S0xXN0Y1YmYwWWV5Tmk1QTF3dC1YRFFsWVVzNnliV2ExYlpCM1QwUTNiMHllYmRVT0RZZnRMS3Y3OWJIMTV1djhvR0FhQmxfSjJQdGpDZDB2NHBZWVVQSnFMaQ?oc=5",
+      "source": "Roland Berger",
+      "pub_date": "Wed, 31 Mar 2021 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-11-30T07:30:43.092307+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Analysis: Understanding Germany’s new Supply Chain Act impact on Albanian companies - Tirana Times",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ1N0TVRIU2k2T3l6VDdMZWNzdzV3c29JT28waHVoV2xEa2JUd0hmMDdqLWNwcHFleDZ3dTQxVmx6N1V3NXgyWDBKbEo5dDlCX1FVUjlQU3lrQkVfclM5bi04VnY4eW02ZDdfZFYwb2xPTWtNVktQaWpFRDJkanRzUTZWTW1sa3FCOTFidTBrc2ZNa3pBSGdWWmJUV0R4Wkl3U0NIaU45X21ydw?oc=5",
+      "source": "Tirana Times",
+      "pub_date": "Mon, 20 Feb 2023 08:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-11-30T07:30:43.092307+00:00"
     }
   ],
   "runs": [
@@ -13899,6 +13926,11 @@
       "timestamp": "2026-11-29T20:15:03.233853+00:00",
       "new_signals": 2,
       "total_signals": 1407
+    },
+    {
+      "timestamp": "2026-11-30T07:30:43.092307+00:00",
+      "new_signals": 3,
+      "total_signals": 1410
     }
   ]
 }
