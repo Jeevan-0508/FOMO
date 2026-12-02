@@ -12752,6 +12752,51 @@
       "pub_date": "Thu, 26 Nov 2020 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-01T01:36:03.688551+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Neue Frachtenbörse startet: Zugang nur für zertifizierte Frachtführer - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcUQtNnQ0VDk1d3hUYzVHWWtZMElkc2kydUJIUnYwR1lfekxFb3NlSjdta2JfbmVXUG1XM0xyR1UyREpzemZEdTZQVnlzNmpBS3pMTmFMTkZXZFJVNDJuR1E4SFBCa3NPNUVFU3hObVllSlMtaFF6aTliWTB1bVM0cXdpOVZkWnFRc1Fsbw?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Mon, 15 Jun 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-02T01:50:32.768928+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Beware of “Parcel Expert” job offers: They’re parcel mule scams - Malwarebytes",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSkd1bVVhWEhQWGFBbzlLazJwRUdXaEQxNlNTcTJlV3R6YVlMNnpIeVlneVlza093aXBGNXdoeE9KSkNCaWNhZkdSb0RLMEVYaVd6NGpjbVY1N3NSTlRLYmpERExVWlRhMGluck4yZEpSRzJaaktLUEh6OXUweVJtbktDUXlPVWNoQW84dFZFVlFOcEpid3NNYjBneXFDUGlOQU0tVzEwZ01tcTA?oc=5",
+      "source": "Malwarebytes",
+      "pub_date": "Thu, 25 Jun 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-02T01:50:32.768928+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "What Will Happen To Condor Amid Thomas Cook's Bankruptcy? - Simple Flying",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9POVluNXl6T1A2RktmZmhKRDVmQl9rcDdJMVdiRnJGSUZ4TnNVUzNTSmNKbDlDZ3pqcHI3MWhQWnEwbEV6OTNxU3ZWX0dlN3lZQU0yRElfRTRyS2FMTFBobHFR?oc=5",
+      "source": "Simple Flying",
+      "pub_date": "Mon, 23 Sep 2019 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-02T01:50:32.768928+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Number of insolvencies in Germany rises by double digits again - bluewin.ch",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcWZpRlFrVTB1QlNXTF8tcXVPUXA4UHdIVVNzWjhQVGtVblpfNEtVY09CWVFSZXpWemVjVGdlTmhjdHM1R1pGRGdYYlRrREUwY2xIRHFjMEktVzN2TlhlanlPVi1sZExMbjQ5VkR5VkpRUFFNdUJNdkFPWVpZWGdGUW5Ba3pPU2JFWHAzaDZPczlOTm5fNUxYMWJMMU1GdXhPbzFHQVM1SQ?oc=5",
+      "source": "bluewin.ch",
+      "pub_date": "Wed, 11 Sep 2024 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-02T01:50:32.768928+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Buying missiles is not enough: Europe needs a deep strike system - EPC, European Policy Centre",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZDJXenV1NHNYakZRbXRrMVQ5RE85Q1pqMWl4TXRfWF9rOHozdFZqOEpBbjRlVGxHSHNCTnZPNVVWRzQ3cGY1SEk0aHJqY2JVbzdXTEswakppR1FNYmFMMTI0Q1dqZFhTemR4a2IyeDYtTmFsRExUMWRIU3hHc1dxaGhHMEVaQ2FfYVNyT2dTOG1YM2prQWkxZklZbw?oc=5",
+      "source": "EPC, European Policy Centre",
+      "pub_date": "Mon, 18 May 2026 07:44:01 GMT",
+      "severity": "high",
+      "found_at": "2026-12-02T01:50:32.768928+00:00"
     }
   ],
   "runs": [
@@ -13999,6 +14044,11 @@
       "timestamp": "2026-12-01T01:36:03.688551+00:00",
       "new_signals": 7,
       "total_signals": 1417
+    },
+    {
+      "timestamp": "2026-12-02T01:50:32.768928+00:00",
+      "new_signals": 5,
+      "total_signals": 1422
     }
   ]
 }
