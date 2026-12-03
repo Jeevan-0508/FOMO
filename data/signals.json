@@ -12797,6 +12797,51 @@
       "pub_date": "Mon, 18 May 2026 07:44:01 GMT",
       "severity": "high",
       "found_at": "2026-12-02T01:50:32.768928+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Cargo theft losses surge 78.6% in October - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnc0a0NOSGRrR3F6aTlaREY2LWtGQk5uYVY4TzUyOF9BbDJ6cVhSRTRTSDJKVlRHWTBTMGdWanF3djhZUGNJNmRyZV9ZZzRkN1JKUWlqc3RfcmxRakVlVXNRekJfZGxnMnl2WGk1VnZRNWVlaXYxM1IzdDlHTThQX1lWR1BwMmZIQm5VTlRqektheEpX?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Wed, 02 Dec 2026 10:49:33 GMT",
+      "severity": "high",
+      "found_at": "2026-12-03T06:46:36.501192+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "6 jaw-dropping food heists that came before the massive 12-ton KitKat theft - Fox News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdF9Ec29JR1pMcTBoZzhQWG8wU3hvUm1IM1hhdGVxVTN3bUE2dGNkTDc5cHY4MVV6MkJDWVhGc1AtMDYzN09GbXZCaUpJX3lwcmxFcHpFSDFJdmt1UHJvbkEwMnpSckdJU1RqQ2xKOURLaGZXZnQ0NGtiYnF6REtVYl9YY2dpTE5VbGVCcEkzRVo?oc=5",
+      "source": "Fox News",
+      "pub_date": "Sat, 04 Apr 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-03T06:46:36.501192+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Nach Tod des Firmengründers: Haslauer Transport-Unternehmen in Konkurs - NÖN.at - Niederösterreichische Nachrichten",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbk0yRkhjNUFTNVpWcUVJUkl1SUl6dGxLR0dtSExGWWQyWHRLbkpBUU82bDBDdnV2TmZhbTZCdTRDcmxmNWVnN09KTEp3M0FSUjVGR0FDY3F4Y1kySzJnZF94VlJkYVlzUDlrTXlVU3FoNFcwUklEWXp3bFJ5Zm51WUZNckxmVjNsRzhtNF9QdUV3TGpSNzg3VXlnRUhDVGU2TVpLSGp4N2dFRnpfeXBoNFdrbHNvUQ?oc=5",
+      "source": "NÖN.at - Niederösterreichische Nachrichten",
+      "pub_date": "Fri, 02 Oct 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-03T06:46:36.501192+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Lieferkettensorgfaltspflichtengesetz (LkSG) - IHK",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQVZWMFhhM0ZxbV84dHRZdFhuUm1Bd19nWWROOUY5Y2JRUFFBV1VQdDhoMnhVd1BEVUdGREx6em52TjNYeDBlRGV1UzVRUVpPbjFNV0k4dDc4NnVteGR0aW5zN2NIdHdqbFNRQVBVNmI5b2pHMW1XMGVSY2x4S3hhU0ROcENVdk9EX1J2VE1EaERxam5oNDBYWC0zbDFIWGxYTVB4Sw?oc=5",
+      "source": "IHK",
+      "pub_date": "Fri, 06 Jan 2023 00:32:10 GMT",
+      "severity": "low",
+      "found_at": "2026-12-03T06:46:36.501192+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "SAP Confirms Cyberattack: What Customers Should Check - eSecurity Planet",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWFlV2todTNvNHdMd3N4YzN5Rlh3V1FnZ2w1TklFRXkxSThVTTBxQ2NvVGdrVHR4WXpkWlhHNDBNekZJOC1wS09pX3NsV1Y4bF9lNVNkdVk2ZWZjNGF2ZG1RT2xUVDNlN3V3S1labGVTTWQxZ3ozMU1kSFMyMFFlcl9JTHpVV05xeXBKbE1PQ2lLMlBMV0E?oc=5",
+      "source": "eSecurity Planet",
+      "pub_date": "Mon, 30 Nov 2026 23:05:46 GMT",
+      "severity": "high",
+      "found_at": "2026-12-03T06:46:36.501192+00:00"
     }
   ],
   "runs": [
@@ -14049,6 +14094,11 @@
       "timestamp": "2026-12-02T01:50:32.768928+00:00",
       "new_signals": 5,
       "total_signals": 1422
+    },
+    {
+      "timestamp": "2026-12-03T06:46:36.501192+00:00",
+      "new_signals": 5,
+      "total_signals": 1427
     }
   ]
 }
