@@ -12860,6 +12860,42 @@
       "pub_date": "Mon, 05 Oct 2026 11:11:44 GMT",
       "severity": "low",
       "found_at": "2026-12-04T07:39:51.582449+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Six arrested in national HGV cargo theft probe - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSYy1TZzVUSllOUmFPYUktckxmT21qNjRiQ0JhcmlkT0Zxc2JOQXlxVFNhajJHZnpDUW9Zd3JEcm42VFFyemczOTg5c3czMnNhMEFiZVBETGg4eS1Danc?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Thu, 20 Aug 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-04T20:35:13.815486+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Frachtbetrug: Falsche Spediteure und ihre Methoden - All About SECURITY",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzRRV05jY09QYm9Ga0hnMjlEbHFUVkRTWGsyMTdKOUZHenZGUUYzaktEVl9pSlMxWmVzWW5aWHZzU0xIOE1mWVN1LS1ZVkRHOUU3T2ZkcC16NnlaU1BmNlF1RWlPMUlGRTQtNnpRQWNDYjlSN3RZdEo3b3BHaXJvcXRqSHRjSDRHbWdTYnVuYjlWZXBaSUQyMw?oc=5",
+      "source": "All About SECURITY",
+      "pub_date": "Fri, 04 Dec 2026 10:57:11 GMT",
+      "severity": "high",
+      "found_at": "2026-12-04T20:35:13.815486+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "U.K. assesses supply chain fallout from Jaguar Land Rover cyberattack - Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVllnY1YwcklyUVhmV3REbDRCdkVRUXFvWlJQY3dOWERVa25FbW9ybkNUUDd6Vm9YVEZkMnI1YzhYYTA1UUN3QTgzcGIyaEtsbEZXMWF2TlN0ajFaTWpRNFotSUxYYWhzV0hETlEyX1U5MGFHa2J1UEtiNTNpZ0dpejA0ZmN4bGNrZ3F3NnhXRjJFQQ?oc=5",
+      "source": "Automotive News",
+      "pub_date": "Fri, 19 Sep 2025 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-04T20:35:13.815486+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Streiks in französischen Häfen 2026: Logistiklähmung in Le Havre und Marseille beeinträchtigt Lieferketten in ganz Europa - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPYkt6OVZoS2dFQkFieFBXTmxFQ2VjRzM3dGJ4SjRPYm1vOVZ2LTBybmxWcU9xdVlfM0lfNUk0Q1NWYXBUOFh5YUVLcFRIZ1haUlJKLTVsX1Jral9ZUTBRSzQ5SWx6YnJZYndXTnJxeXgxdHNwX1Jra0RMUmtfUjBLb1JjS1JJbTZlOWxmVlVtQzVQel9QSkFSMjVUZWgtM2tvc1AyS3U2MHoteVdjd21BSlctOWhtYXpyQ3doQmwwMlR2RVF1TVBybTktWmtFRHRvdHhRcmYzYVJqYW1WcE1ORURtVHVoZWZWTnBzcE5sNmx5ZGotZGQ4VF83clkyMlNTSEE?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Fri, 29 May 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-04T20:35:13.815486+00:00"
     }
   ],
   "runs": [
@@ -14122,6 +14158,11 @@
       "timestamp": "2026-12-04T07:39:51.582449+00:00",
       "new_signals": 2,
       "total_signals": 1429
+    },
+    {
+      "timestamp": "2026-12-04T20:35:13.815486+00:00",
+      "new_signals": 4,
+      "total_signals": 1433
     }
   ]
 }
