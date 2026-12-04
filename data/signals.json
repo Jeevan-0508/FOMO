@@ -12842,6 +12842,24 @@
       "pub_date": "Mon, 30 Nov 2026 23:05:46 GMT",
       "severity": "high",
       "found_at": "2026-12-03T06:46:36.501192+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "How Rising Cargo Theft Puts New Pressure on the Pharma Supply Chain - Pharmaceutical Commerce",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMW1QNHUxRHZWZTlpTjhhclc3dWJxcmI2QzB1MWZBZzdPSndUdXhaeGtqQ0pqcG41R0M3bFU3Mjh2d2VOdzRoWEN0X2N4R2l6bHpEUkkzY24yTDVQXzJjR3ppNlFFUkw4M2tMamJNOS1kbVV2TTRibEFBUHdab2M5Mm10UlVxQm1yOHZRcndyUnhfRHlrODZFOG95NmQyYUVxTFZCUjI4LWZ5MFhtVk12RFpjRG5Lb0luM1ZXdWJmckVyR202UW50UGNR?oc=5",
+      "source": "Pharmaceutical Commerce",
+      "pub_date": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-04T07:39:51.582449+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "German Supply Chain Due Diligence BAFA Issues First Handout On Risk Analysis - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaGUyOW1LSDdqc3Y2d0JCTlVxMDZVeDI4VFNQSUthVVFPMU8xNGszQzJLcGhUMU5TaWpzbVk1ZEhfRXZtTDFTME5QZEtDS0NVem1HcGU1bDdnVjVTWDQ0QXZ4V185Y3NsUWFNaFFZVmMyaU92V2p1c0lTdkw4STQ0VHg0Y3lMSUVCcFdXNFIydEdOYk9heERlQTE3NG1rRlJVMTVaa1E1enZvd2VHdzE1RVU3elRPTkRBRDY2VkxJTER5Nl8xVUhNa2lOUzgxSHdVOGhDZFk3U0VsNmliaExEXw?oc=5",
+      "source": "Legal 500",
+      "pub_date": "Mon, 05 Oct 2026 11:11:44 GMT",
+      "severity": "low",
+      "found_at": "2026-12-04T07:39:51.582449+00:00"
     }
   ],
   "runs": [
@@ -14099,6 +14117,11 @@
       "timestamp": "2026-12-03T06:46:36.501192+00:00",
       "new_signals": 5,
       "total_signals": 1427
+    },
+    {
+      "timestamp": "2026-12-04T07:39:51.582449+00:00",
+      "new_signals": 2,
+      "total_signals": 1429
     }
   ]
 }
