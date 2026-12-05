@@ -12896,6 +12896,42 @@
       "pub_date": "Fri, 29 May 2026 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-04T20:35:13.815486+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Cargo theft losses surge 78.6% in October - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0tYR2IyaUdzQjEtbzQ1RlVYZ0VoY0NIaXVPdzJ5MDVqSFlxZzlJRFZxRlJnRHozVG1kN1lXRzN2VU5IVjF5Z1FoYWcxdE5BYWt5b0hVd3lXOHVUVXlXWVk1OUtpT3FRamt4TjYxaUJ3dkVfUXhKS1d2T3J3QzAtdk9ZeEo5UkN6OHBXQjdFMGpXOUUxaWJoTA?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Wed, 02 Dec 2026 10:48:28 GMT",
+      "severity": "high",
+      "found_at": "2026-12-05T07:03:06.448625+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Unternehmensinsolvenzen nach wie vor über Vorjahresniveau - verkehrsrundschau.de",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSVBWRmU0Zkh5TnFKWVFNVmVkZ2RsR2dwS2lrZFR4RS1LR0VDZkVBTHNiVUtyNlREUnR3LTh4aFN3eVU1aW9Ya0xiMkVRQnhveE5vZWUza2NtYzJaMkFBdlpxY0x1SDF6a3NiUE5zZzhuUXVlVTBjMFVMdi1IZ2xSbmJ2V1c2YmlDa0Zyd1FQeDloX291QXZPV0xDY0ZwdFI4OGlQSk1PMzM4LXAxZjFRcHJ6ZldCaWgzVGVFY2xzZDJ2TFZfMUhDU1pn?oc=5",
+      "source": "verkehrsrundschau.de",
+      "pub_date": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-05T07:03:06.448625+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "European Parliament adopts CS3D: New ESG litigation risks in the supply chain - Hogan Lovells Cadwalader",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcm51eXgxQW5ScHdYZ21sSWJXOW1kUTI4Ylc5eGpoM2l6Y3NOTHgyUTR3Qi1aeUtyVkVlNW1kNC1qS3JqSEt6dzcyNFo0cmNvanJiOHUydFNQV2lvSUVLQXNEd0t1OTlrekJPcDhwQmU2bDFUUXhvNjhHVE4tVHdPaUZ5Qm04c0oyVl9mTm1XY1cydVg0cHJyOFYyMlFUUWwwOEJhUGc0YzlrQmVTNnBNZVdB?oc=5",
+      "source": "Hogan Lovells Cadwalader",
+      "pub_date": "Tue, 30 Apr 2024 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-05T07:03:06.448625+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "German finance watchdog orders Commerzbank to pay 1.45 mn euro fine - bfsi.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZTN1RUNLdTV3SGdKVlZEODllRGVKVk92eUdhNTA5QkR3WWxhOW1yUXYxT3g0aGV0NkRQY1RTa3lKNFZVcEMwX0dTLW9ic01OOHNPei1XUkVPWTdIOUxDZVFENzhuUXB3MHl2ZVNQekZzdl9XMGp4SmlFdVpQbTRsWl91c0tzTDV6QVlEWDFoT3BDN1FEMTNMQUw1UWl3V2Y3ZDdycjRwNGdZVTB0R3VTdVg1MGhtQVVUTnNNWURhbE90Mlg1ekFSM3Fwb9IBxwFBVV95cUxObU5NVThKSjJHNHo5YUlPX2N5VWwteV96emtKcHdadDMySEhzaVZ3WnRDNTZlT2pteWxESk91VjRER3lIdkhQSUh4MXZmUWtISHhyQU53bGlVTDk5aUVMM1R0TUpkRHZIeXg3cTdDbFpFVzRESW9lY21KUlpuQXlialZ6YUFzUXhkdXpuWVNfUldpQkpXR1RCcW1wbkR1Q3ViMTZUczhsZUdfVjVWREMxYzZZVDNlVXFaaDFzcXk0Mk5NUlhmNzc0?oc=5",
+      "source": "bfsi.economictimes.indiatimes.com",
+      "pub_date": "Tue, 23 Apr 2024 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-05T07:03:06.448625+00:00"
     }
   ],
   "runs": [
@@ -14163,6 +14199,11 @@
       "timestamp": "2026-12-04T20:35:13.815486+00:00",
       "new_signals": 4,
       "total_signals": 1433
+    },
+    {
+      "timestamp": "2026-12-05T07:03:06.448625+00:00",
+      "new_signals": 4,
+      "total_signals": 1437
     }
   ]
 }
