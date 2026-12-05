@@ -12932,6 +12932,24 @@
       "pub_date": "Tue, 23 Apr 2024 07:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-05T07:03:06.448625+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Europol warns that digital fraud exploits trust between transport companies and their customers - Informat.ro",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZnY5U0ZaajBOanh6Q1VQdXluRktCeUV3cThHb0ZuRDQzaV9GcnNNS1dUdTdKUm5PMDI3SmJKVTgxY2RuUWxaUk00VXc1cWFid2Jod1dWeGVRMTZXTUQ3aVFuUXRSZ1g3Zlo5a3hXOVJFbTFpYTZib2RYT3RSeVhGa1dIQmJGX2trV2RKS3h5Qks1S2xMNXRybDVxMEVscUw3cEhudWN1MlcyTzNub2s5UWNIY1d0am1VbVhjek1Hd3VpM1ZjS0Rv?oc=5",
+      "source": "Informat.ro",
+      "pub_date": "Sat, 05 Dec 2026 13:00:47 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-05T20:11:17.771946+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Europe’s automakers brace for disruption as Iran conflict escalates - Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMXlDMlhHYUUtMEY1S2N1M0hFRHhuZVdrRjBpdVRyU3VJNHh1MXEwZHZ0ZzIxZFJHbEt3aVprX1dFbEdPTUYway1wUGwwTGdMMENyejBkLVMwOGVBbEFfRnFPQ3d3T3d4ZnBibFp1d2RsbnY3SnU4aTdOWWtMcGtod3JrXzlGclVUTUhOVU1SUmN4eEZxVDRvUA?oc=5",
+      "source": "Automotive News",
+      "pub_date": "Tue, 03 Mar 2026 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-05T20:11:17.771946+00:00"
     }
   ],
   "runs": [
@@ -14204,6 +14222,11 @@
       "timestamp": "2026-12-05T07:03:06.448625+00:00",
       "new_signals": 4,
       "total_signals": 1437
+    },
+    {
+      "timestamp": "2026-12-05T20:11:17.771946+00:00",
+      "new_signals": 2,
+      "total_signals": 1439
     }
   ]
 }
