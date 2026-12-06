@@ -12950,6 +12950,33 @@
       "pub_date": "Tue, 03 Mar 2026 08:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-05T20:11:17.771946+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Avoid these truck parks in France as cargo thefts multiply - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lMEtBVXZmVU5DaG16NEVuZUxoZktmbmxJT0RWMW9ZLV95eG03b25KNDRHeUxUdHZXSkNsZ0JQSW9LdXQ2RDRjX0JnbGt1ZUhtMzZTQmxfQVh6QQ?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Tue, 10 Feb 2026 12:43:29 GMT",
+      "severity": "high",
+      "found_at": "2026-12-06T06:52:59.642603+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "\"Frachtbetrug\": Polizei warnt vor neuer Masche - oe24",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVFExZEJ6dmo0UE12MkNZR1BUSjhvYkNFc1R4eUpiVlNud3VUNnBuQVNka1doYmd2YlE2ek1CU094U1BnX01pSVU1SUNEa2pLZ3oxWWFuZGlENzBKdE1PNXlzd1c2dTRZWGhVQnZ4ZVVfVDM3R3ZjZ0RFeG9sdmQyV9IBhgFBVV95cUxPOWhhd2U5TnM1ZmJ0d1BaMGZuVjRHU09qZlJhX2p3dnphbGg4aUoyOThRMzB5NXZvR01LZUlreXJUYTluRXYyNk42c2pFby1uT3BHd0tMRzVPRG4taG4tc0hFQ2JXWWZYRTItanVqcThsdDM2ZS1zaWl3a0dzUzVJWnJsUGZ1QQ?oc=5",
+      "source": "oe24",
+      "pub_date": "Tue, 24 Nov 2026 10:52:41 GMT",
+      "severity": "high",
+      "found_at": "2026-12-06T06:52:59.642603+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Germany to be paralyzed by rail strike again - RAILMARKET.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcEFhSmJVUHNLa3N5LWdDdkZMN3E5VHVQeThiZzdkVmVidDd1NDhub0VtRjNWVDdqQVhpM2hnSjNqblBtSU01bEFiYVc0ak1VdVMxejhBWFBoQUFUVHA4cmV1ME1wUDV6cm9oaS1aMXZOdEVpV0habElVVWRKV3RTWFBPblBXNEZ1ZHlZUU1McUhPblkxcnBrWENwbTVXSlc5QnVINEVCVG5vTFpw?oc=5",
+      "source": "RAILMARKET.com",
+      "pub_date": "Tue, 03 Dec 2024 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-06T06:52:59.642603+00:00"
     }
   ],
   "runs": [
@@ -14227,6 +14254,11 @@
       "timestamp": "2026-12-05T20:11:17.771946+00:00",
       "new_signals": 2,
       "total_signals": 1439
+    },
+    {
+      "timestamp": "2026-12-06T06:52:59.642603+00:00",
+      "new_signals": 3,
+      "total_signals": 1442
     }
   ]
 }
