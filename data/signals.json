@@ -12977,6 +12977,24 @@
       "pub_date": "Tue, 03 Dec 2024 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-06T06:52:59.642603+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "The fraudsters are collaborating. It’s time the good guys did too. - FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVJlSC1sRnFGSndhaklzNjlIWUNIdm9QeWpya21jdHN1bkVKYnlIaGtZbDBRaXhFMGJDa0ZyU0stc1Z1NmQ5ZjJ5WHVOZDNqN2M4V2ZNWXJQWlhQM1FPRW9QYnFrN054djBkTVBsUVJlaUgzNU1VMFJZUFc5bkZYNU02WEZXOHIyVzN2eFN2RGpDYTQ4Tnc4ZFpwQk1uUQ?oc=5",
+      "source": "FreightWaves",
+      "pub_date": "Tue, 12 May 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-06T20:12:27.854482+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Germany to be paralyzed by rail strike again - RAILMARKET.com",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT1d0dlIySWtjM3ZTbWFWeF9QUnFqOEJwbjVfQmlUUUpUbDFQY2hBSEUyY3dKWld6cjdCVWd3MHlKSTJhRnlDSFAzNUF6bkNPYjFpQ3RMOXlsS1ZkVndBVl9oZ05iYklpazZ1UllkQnZqNF9NUl95Umd4eWZTbzJzRHlJVXBvU05aSjJTTFpPbF9pdnFzdmRTR3NibGRPYnk0MktKTlRTV2dLZ002cmpndnNZdTRDMTI2WklRUEhVNGF5czBIbXIzR1AzZWVWUkltb1ZMaEM1WTJyd1BvaWU5Q29fQXpqMHkwVXhXOUJnbHU?oc=5",
+      "source": "RAILMARKET.com",
+      "pub_date": "Tue, 03 Dec 2024 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-06T20:12:27.854482+00:00"
     }
   ],
   "runs": [
@@ -14259,6 +14277,11 @@
       "timestamp": "2026-12-06T06:52:59.642603+00:00",
       "new_signals": 3,
       "total_signals": 1442
+    },
+    {
+      "timestamp": "2026-12-06T20:12:27.854482+00:00",
+      "new_signals": 2,
+      "total_signals": 1444
     }
   ]
 }
