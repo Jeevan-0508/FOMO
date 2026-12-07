@@ -12995,6 +12995,15 @@
       "pub_date": "Tue, 03 Dec 2024 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-06T20:12:27.854482+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Erratum zu: Einen Netzbetreiber fit für das Lieferkettensorgfaltspflichtengesetz machen – der Case der Stromnetz Hamburg GmbH - springerprofessional.de",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXJhZDFoUUlKUk9IU01GT1o2bmRnMFVObGVYcmNKelpOWUhJUFYwQ2NVRUc2azBvcVJaMGhKLU1NMm54VGdTWDNwbDdJa1ZRclQwdk5IQS1Xc3ZWemd3b2ROQVk4R05wY0JUajZ1dWZaZXllWnVnZ2xndHhiOExWcmhZWXpfZW9JVGJBRndYXzU3eTZCT0FlYzl0OVVTUzlGLV9ROTItSDZQOWhtZlE?oc=5",
+      "source": "springerprofessional.de",
+      "pub_date": "Tue, 06 Aug 2024 04:27:04 GMT",
+      "severity": "low",
+      "found_at": "2026-12-07T07:25:31.062045+00:00"
     }
   ],
   "runs": [
@@ -14282,6 +14291,11 @@
       "timestamp": "2026-12-06T20:12:27.854482+00:00",
       "new_signals": 2,
       "total_signals": 1444
+    },
+    {
+      "timestamp": "2026-12-07T07:25:31.062045+00:00",
+      "new_signals": 1,
+      "total_signals": 1445
     }
   ]
 }
