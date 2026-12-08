@@ -13022,6 +13022,51 @@
       "pub_date": "Tue, 14 Jul 2026 19:34:25 GMT",
       "severity": "medium",
       "found_at": "2026-12-08T01:41:18.810779+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "12 tons of Nestlé KitKat get stolen: Microsoft to McDonald’s, reactions worth your time - People Matters - HR News",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSWxCTVJmSm1KUGZNOVQ0TXQxWGhWa3dWc3RuSlVQLTVHdU1HS2lnQkE3ekhlckRsaVhGRmxSc28tTzdPdDF4ZmZsNUREOExhalVpRDBETGdKMTZhOWRLSUF2eklCbV9tMHpDN3dqTWhmMTJTTGQ5bjM0cDhJaXJ4U3dQM1FzZVpScmYyVEp1V3IzVThHODI1MXdBdTY4bjduQTNzZGJNVVV4LXdrbXEyTVhoN1NzMmZhZmZTazF0SkNwVDdRd0FkSjJRUUNpZw?oc=5",
+      "source": "People Matters - HR News",
+      "pub_date": "Tue, 31 Mar 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-08T17:57:40.762808+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Frachtbetrug in der Hochsaison: Diese Warnsignale zählen - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb3VPVUxtUkhLYTJjbEpvUTJ1eW05a3JMOFdMQVh4MWY1Tk1kSXhIZ19wT0RSWDBRWmpLOEV6WFROVDlXMGJ0YURySWZadTl2ZWdhMlBQZ01IVFlQbEd1eEMwSHNIS2s2cmlHQk1mUXZueUtrazdBS0J6by1BMXNMci1Mdi0wci1nQWc3RlFMRQ?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Tue, 08 Dec 2026 04:11:17 GMT",
+      "severity": "high",
+      "found_at": "2026-12-08T17:57:40.762808+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "TIA survey: Truckload freight is primary fraud target - DC Velocity",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGt0eTlhWENfdGhfRHJRSUZEQUdXYzBkRkoxX0VidkRneTRrcFFtX1VzUUpKMG0yd0dUVUwzSXdPLXIxeEl4TkRXcjlURG9XSEtHVVdxUC1uMkNFd3FsYkM3Q1Z6VmQwS2dJOVZGa25lcjBnWFlmbl9ReXc5bTY4ZlItZmE3aHNFZjZCdkNZZ3ZCOEdaaTBueVFmN3NtZkU?oc=5",
+      "source": "DC Velocity",
+      "pub_date": "Tue, 17 Sep 2024 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-08T17:57:40.762808+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "77 bankruptcies in July 2026: Germany – alarm in the TSL industry despite statistical decline - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRGNtdVl4anJOUGtKcnlvd1RhVmVWaWZvckFrNlJEY2hDaHVPejZneXBxWnE3RnA5UHhLU1ExcU9FcVJYSm9OR2QxZlpCd2hXNmhwTEwySWxuX3FNX2szMkF1Nm5HcWd0bnF6RTkyQlpDSFc0QThLdzdVSk9QSElGRXVnOG44U0lDT0hYME9Lc1B6QmpzeV8yZnh0clVWZmVLWW1zRlZjRU04WWJrVUd2TmZYMkpZbXFKNHR4Ry1mcG5wblE?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Mon, 20 Jul 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-08T17:57:40.762808+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "German developer GIEAG enters preliminary insolvency proceedings - Green Street News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZTRhbUJXNEVPdTh2TGtiS3BDZ0NhR0x4V0UtLVBjYWtuek9adlhZYnFBM20yRmxuYmJFVURTWEQta2hVVlJRUGM4TVVUVWYzMVV3cVBnZGZGM0ludzZVZTlxTDV6VWVEWlFXamNhakZaVmhMbERGNFI4bTZuNzVqRjZmRWVDVTFEekZYTHAzaURDR05YejVQb2NFVkpwYjd5aFlr?oc=5",
+      "source": "Green Street News",
+      "pub_date": "Tue, 08 Dec 2026 11:34:44 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-08T17:57:40.762808+00:00"
     }
   ],
   "runs": [
@@ -14319,6 +14364,11 @@
       "timestamp": "2026-12-08T01:41:18.810779+00:00",
       "new_signals": 2,
       "total_signals": 1447
+    },
+    {
+      "timestamp": "2026-12-08T17:57:40.762808+00:00",
+      "new_signals": 5,
+      "total_signals": 1452
     }
   ]
 }
