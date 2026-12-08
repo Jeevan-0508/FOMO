@@ -13004,6 +13004,24 @@
       "pub_date": "Tue, 06 Aug 2024 04:27:04 GMT",
       "severity": "low",
       "found_at": "2026-12-07T07:25:31.062045+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "9 cargo thefts a day, £65m lost a year. Yorkshire police target HGV gangs - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0ydzFiZXhZbG5rVU5qdk5xc3d0N0JTNHFpWUhHczlvaVdseGlYa2pzay1OcFh0bldnZFExRFpTUzZ4QWZsWHdOWkppWWw0a0NsUVJRTXRpamVSZld6b3RFTHA4bGNCS0VLd2RQU0xZSHhkQQ?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-08T01:41:18.810779+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "ZEGO’s Cyberattack Pushes Bavarian Textile Firm Into Insolvency - CircleID",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVS1zNUJBYkdvZVNSZXV5dUJZcDBlVU9KODNaSGFIbjZ1UXZNeW13QnBXLVBHS2VUamc2X0N6ajVjV0RZdkdZMUNCU2FScDRzbWEwaWVneVVPT0hfRVE1NGZOWFVpY2psS3lZR1dwWWJ4NGFkRTZodE5JSXN5SEtTclJHMWhmRUxzM294cXlfXzY0NTQ?oc=5",
+      "source": "CircleID",
+      "pub_date": "Tue, 14 Jul 2026 19:34:25 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-08T01:41:18.810779+00:00"
     }
   ],
   "runs": [
@@ -14296,6 +14314,11 @@
       "timestamp": "2026-12-07T07:25:31.062045+00:00",
       "new_signals": 1,
       "total_signals": 1445
+    },
+    {
+      "timestamp": "2026-12-08T01:41:18.810779+00:00",
+      "new_signals": 2,
+      "total_signals": 1447
     }
   ]
 }
