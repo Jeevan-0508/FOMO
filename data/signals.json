@@ -13067,6 +13067,33 @@
       "pub_date": "Tue, 08 Dec 2026 11:34:44 GMT",
       "severity": "medium",
       "found_at": "2026-12-08T17:57:40.762808+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Amazon Warehouse Workers Strike in Germany and Italy - Supply & Demand Chain Executive",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTjNuSy1YTVFtUm5Id2YxT20tUGlmYmhTMzJfSERIS1BiRDZtTzdBV3NSMkdlMlRGYzJ4TUxQekJIS1RIdTd4d2ttc3N0UXV2R2VCVENTeTY0MWczUi10dmJoUTl4ZHZzeTJUQmNMTE9kZm8waFRBT09wU1dCSklKcTZ3dTRkQXpxMmVfeHZhR1pXTzh1dXdLaFNTdjZmZ19FSW1BRF9oR3hicnRyWkE?oc=5",
+      "source": "Supply & Demand Chain Executive",
+      "pub_date": "Mon, 27 Nov 2017 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-10T13:58:01.834147+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "The Middle East conflict continues to escalate and disrupt shipping routes: Why supply chain resilience is the new normal and three ways to do so - Marsh",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRE5rd0dKNXpIYVY1bGJweVQ1OWdldWxFRzRIcEZqVkVqRWNhaExoSlMwNk5JSXlEb1MzSTNiU2tTVno2Q1dva0ZjSlhCN2VfYVhTd2JqelZ5SmNSSU80R3dNWTVHLWJkaWFLdHRtU1ByLXVKcnBwUTBGcWxGOUhUbWsxNUdlXzVaVUttYjFSYTRpUlVjWVVET1kyR1RGYXV4ZGhsN2xhc1BJN0NQdk9GVldJdjktbXVy?oc=5",
+      "source": "Marsh",
+      "pub_date": "Wed, 11 Mar 2026 08:41:03 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-10T13:58:01.834147+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Amazon: Verdi ruft Mitarbeiter zum Streik am Black Friday auf - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNDJmbHBoQl9ZMlpFVWZyNDQ4T2ZHaTBBbFB3VnlBdElkTHpJME1UZHZTZUZPSFo4QUppU094QWpnQk82U3l2UWhRODA3UnNiLTc0eVdGbENuQWdwMUpIbGtxbmNZUHZRWFVyZ0ZHNnRaZWtWZ2U2OWxWYVZhYTNPaGdiMmxMcVUtTF9hdWhwaU5Ma3JpMjBTU0ZrbEtLaHpweGk3NThQcUZNMHZFSlBXVS1EVGJnTVZYbUtWdUR4d2V4NkU?oc=5",
+      "source": "FAZ",
+      "pub_date": "Wed, 27 Nov 2024 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-10T13:58:01.834147+00:00"
     }
   ],
   "runs": [
@@ -14369,6 +14396,11 @@
       "timestamp": "2026-12-08T17:57:40.762808+00:00",
       "new_signals": 5,
       "total_signals": 1452
+    },
+    {
+      "timestamp": "2026-12-10T13:58:01.834147+00:00",
+      "new_signals": 3,
+      "total_signals": 1455
     }
   ]
 }
