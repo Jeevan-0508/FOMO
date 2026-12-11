@@ -13094,6 +13094,24 @@
       "pub_date": "Wed, 27 Nov 2024 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-10T13:58:01.834147+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "RMM software: a new weapon for cargo theft - Techzine Global",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHpkcEthdXZHZEJyVDJuSlJVcmg5RVpNbDNhM2RMaExSbW8tNm81bHBHaE9ibnZrVG1kZDFVV0pmMHJsNXVhS01TUnRqZDNqNUVudEN2UmlUc1ktajBidThCaFdtYURhblFGb0M2cTRyRkQ3TS1HMlM2Nkg2OTdCSVJBaExxNEJMRU45QjJTTTE?oc=5",
+      "source": "Techzine Global",
+      "pub_date": "Tue, 04 Nov 2025 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-11T09:03:24.086733+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Streik: LTV Protest-Konvoi weiter auf dem Weg - TRANSPORT - die Zeitung für den Güterverkehr",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaFhOaktWbTF6MF9xdGQwWDZLVlRlakdIeXMzOGdDYUZDWTRkekRQa0tTaE5hYWxnckhyTWFDd2NsRFYzNUZkUndTQjBJRWtaV0NONmZQUVQtSlgtbmFZQkIwblNOQWJ6TlF5WUk5RVRSdVlJa2xHSFhTLUp3YkpLUlNKSGdnLXd6eURDSGthXzNxOTl2VFpfbA?oc=5",
+      "source": "TRANSPORT - die Zeitung für den Güterverkehr",
+      "pub_date": "Thu, 11 Jan 2024 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-11T09:03:24.086733+00:00"
     }
   ],
   "runs": [
@@ -14401,6 +14419,11 @@
       "timestamp": "2026-12-10T13:58:01.834147+00:00",
       "new_signals": 3,
       "total_signals": 1455
+    },
+    {
+      "timestamp": "2026-12-11T09:03:24.086733+00:00",
+      "new_signals": 2,
+      "total_signals": 1457
     }
   ]
 }
