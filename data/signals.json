@@ -13157,6 +13157,33 @@
       "pub_date": "Wed, 03 Jan 2024 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-12T05:36:21.570963+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Survey: Concerns Over Cargo Theft Continue to Escalate - SupplyChainBrain",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS1JVWkh3Vlg2NDd4UmlvZ3FRSmc2ODNFTzBiRFEwNXp5WXdMLUNmVTVDdjRxS2duS05STXM0TVA3QlVUSkZrcjFYaGdITmZRZ0lPQ0cwaV9qMWtRdVJvRjh3M0otMkxYY1ZEaVgxamlBcnVwUWFCZ3UtdnJyb0Q2cmZxeV8wcENDdUlxMFJUcjEwenZUcWRnVDJxcHlPaFhLd2xJ?oc=5",
+      "source": "SupplyChainBrain",
+      "pub_date": "Mon, 28 Sep 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-12T21:53:42.055257+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Germany’s Hospitality Sector Recorded the Country’s Second-Highest Insolvency Rate in the First Nine Months of 2026 - Vinetur",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUlFTZUlwS3BEZWxwdkJLTU13OC16eUlvbEpyVFN1V3V3TGJ2YUJpQ2lEWnFmbnZkaEl0LURta2xQZmJYaUZibDJGWUtNNUllTExreUlhektsV3JfSEhyYzdNSXFKdlkxRGd2Rkx2ZXlIMlAwVmVPOUo1dFA4M0lLY3UyMTFBaTFYeHpuSXZoVzB2NHk2V2JxaGZ4T0Z1WlhaRW80YVowM3VlNjZYZi1LS3BPci1NVXBVUFNwdjZub2VEUXowRHd6WTFsd2NzQ0VDV09FR1Vic1JMeTUtQTcxQXFsaG9UZllCY3hqcVNMeF92d9IB9wFBVV95cUxPYndkcW5wblVFaTY0dXdsUXlraktiOHpBdEx5bVB0NG1qa0xLUTcwZmtWOHktM2JQaTdqSWRkSVpVV0FJREZBOTJkanZoZk1HaWE5M3hGU2NiY3g1S2ZJTWwzS0k4X3lpcXZQeTRfcm9ialpTaXZnQWZlMkxkZERNUXRqdF9BeDVZNDN0cERVRURFektGVnRHZm4xZEc0V2hyVm1DLVdXSUREUVJnMmUzOF9aVmt6dF85eTVKQ1NabHBIZTJwcHRmMHYzOXhtcG5McXV6U095VXZQNGZXVkNOeFhXX0p4VHM0ZHJuazc5OEtNNDFSZ0hv?oc=5",
+      "source": "Vinetur",
+      "pub_date": "Sat, 12 Dec 2026 19:27:48 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-12T21:53:42.055257+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Insolvencies in Germany climb despite economic upswing - Ghana Business News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLTlyUWpiYzhSVHlqZnM4TWk4R3ozNmhBcFpmOEd2a04zVm9PUEMyMnkxdG5GQ0FQZFJsWkhhWWk4OWxFMG9TT0FYTW5UVHZwVzgxalJHdEtYZm8za0Q5T0hUZnpNVWxmQTk3YThGNGJWOURfU1AxWEJwaUVGQk9MdEFNUzExSU9oNGY2WG9aY1RhSkkyQUIwbHZxemxNZjhhN1E?oc=5",
+      "source": "Ghana Business News",
+      "pub_date": "Sat, 12 Dec 2026 08:46:11 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-12T21:53:42.055257+00:00"
     }
   ],
   "runs": [
@@ -14474,6 +14501,11 @@
       "timestamp": "2026-12-12T05:36:21.570963+00:00",
       "new_signals": 5,
       "total_signals": 1462
+    },
+    {
+      "timestamp": "2026-12-12T21:53:42.055257+00:00",
+      "new_signals": 3,
+      "total_signals": 1465
     }
   ]
 }
