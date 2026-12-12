@@ -13112,6 +13112,51 @@
       "pub_date": "Thu, 11 Jan 2024 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-11T09:03:24.086733+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "2024 a Record Year for Cargo Theft - Heavy Duty Trucking",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHT2k1NUFhekVpVGhMeWZpUmtiUUwtUmhwWWRBMFhkOE5iSzlCcjVOcmlNYUt5b2VOZlRwdzBHdjl3QlphenVyVFFZVjRDT0QyWWhXSkdfQUdIMTRvLUJ1UmhQb3V2dm1Dc3VuWlpXMmQzTHBlYzEw?oc=5",
+      "source": "Heavy Duty Trucking",
+      "pub_date": "Tue, 21 Jan 2025 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-12T05:36:21.570963+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Neue Betrugsmasche in Oberösterreich: Täter erbeuten ganze Lkw-Ladungen - Oberösterreichische Nachrichten",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUXdhNWFJSlktNDlxT1QtMm0wVy1majF5elpPTFNtX0NXckpGQ3ktd0MzR2xUZ0Nwb2IxamtLdENKMFhYWjdrR2Y0WFBHRzRnUHhMTUdqaGRFTTNic08yek9PVG1Qck92YjNPTktPNnk0Mi03UzNnSDhlT04tLW5IcTJGSUdRdWF5cDdCUUNoR1h0Wnk1dHVmNUhzd2FRNk5NMk1pZ3NMd1RXQ3JYckVMaVpBakhTWlZpRjA1Qnpneld5bGZkamlz?oc=5",
+      "source": "Oberösterreichische Nachrichten",
+      "pub_date": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-12T05:36:21.570963+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "DHL discloses system hacked by outside party - FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRkNxZC1lSm0zYjBBbzJaOThtaE1EQzFhZEVoN3JaMDZyOWJ1MXRsYmJ4dGpXM2RLWjVCejM3R21GY2J6S3cxUFBkblQ2NE1VcWtIWFhhdU1zazN2VGVDSnN1ZWVRSUdOZnVVekExOVJaMTBCNzA1RFgxMlc0NWYydjJheWY?oc=5",
+      "source": "FreightWaves",
+      "pub_date": "Fri, 11 Dec 2026 19:31:06 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-12T05:36:21.570963+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Wirtschaft und Menschenrechte vor Ort - Zum Lieferkettensorgfaltspflichtengesetz in thüringischen Unternehmen - Uni Erfurt",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONFM4UVQ1YVBNbXdXRnBMN0E4bVVUOTk3REpKMHkxbnBQZGRjZzh6WGxPZG53Yk5oTnJ5Z2hGcTdVajhjOXk4Y2RzRjVBYmNRS1JHTHRVcXZWMFlxTTloRlhSVTFiazJidnJRQnhCdVAzZV9BYjNVQ3B2cTRWd0lhajdfejRFR2RfV3BvRHVVUVFLMWZNNWNXWmplWWh2YlNKRGxBQ1Y1TkYtTlk5QkZQdldvR3Q1RnROMUpOS2dSRmRZM3kydm1iM0pfZG8wSllLeGNjVl95YTFSZG1MVGFnelg1NUVHQ1NxSEEtX2w4NWNQa1k5SUhoTlZkd1p2VC1lX0gzNA?oc=5",
+      "source": "Uni Erfurt",
+      "pub_date": "Wed, 28 Feb 2024 08:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-12T05:36:21.570963+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Protest-Verbände distanzieren sich von angeblichem Generalstreik - Junge Freiheit",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjJzaFVNUFA2eVg4ODFlalg2RGwxNnhJdzltX05Qb2o0cWNjRl9Ia1RxTzdhemRLcGN1d0laTk85bzNVSzF3Mzl0d3pqWDV6R25HUnYwODk4c3VGUGc4NV9Ob1RrWkhkd1NaUXRoeFRVcS1kMkJ4dGQ0Y3AtX3Y4ZlpxLWZoTndTemsxckhPSDFZeUlTdWxBODZUbHQyY2pxNHJGaTBJQ0JWdw?oc=5",
+      "source": "Junge Freiheit",
+      "pub_date": "Wed, 03 Jan 2024 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-12T05:36:21.570963+00:00"
     }
   ],
   "runs": [
@@ -14424,6 +14469,11 @@
       "timestamp": "2026-12-11T09:03:24.086733+00:00",
       "new_signals": 2,
       "total_signals": 1457
+    },
+    {
+      "timestamp": "2026-12-12T05:36:21.570963+00:00",
+      "new_signals": 5,
+      "total_signals": 1462
     }
   ]
 }
