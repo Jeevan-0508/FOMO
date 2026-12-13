@@ -13184,6 +13184,15 @@
       "pub_date": "Sat, 12 Dec 2026 08:46:11 GMT",
       "severity": "medium",
       "found_at": "2026-12-12T21:53:42.055257+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Versicherung warnt vor neuer Lkw-Betrugsmasche - FAZ",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVk94Z0FxSTR3WHJFZEZwUHB2R1VvaXd5ejR4eEg3dmwweHk1c1h4S3QzTEZ5Qi16cTRMYTdNU3Y3V2NpNzdZT1c5ajN0OEx3RmRlQ0gzX2s0RzNlTU9xOGdqWkVQZlkzb1ZuWDRRS0RzTC1JX1dtWXZtWjN1eWJtUGVyX09JblJlVGNLaHBSSms1ZE5oRTlJTFlzZEpmWlpOXzNBbHFkRjZpZTJFUUlmNQ?oc=5",
+      "source": "FAZ",
+      "pub_date": "Tue, 04 Jun 2024 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-13T12:49:14.274232+00:00"
     }
   ],
   "runs": [
@@ -14506,6 +14515,11 @@
       "timestamp": "2026-12-12T21:53:42.055257+00:00",
       "new_signals": 3,
       "total_signals": 1465
+    },
+    {
+      "timestamp": "2026-12-13T12:49:14.274232+00:00",
+      "new_signals": 1,
+      "total_signals": 1466
     }
   ]
 }
