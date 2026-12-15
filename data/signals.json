@@ -13211,6 +13211,60 @@
       "pub_date": "Mon, 17 Aug 2026 07:00:00 GMT",
       "severity": "critical",
       "found_at": "2026-12-14T07:33:38.936106+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Wie Frachtenbörsen Betrugsversuche erkennen - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa3RDSF9ya3c3WFZyeEhoMlUydDBidEJ4NUVIeFp5R2hiTHM1a1V1aWQyZzkxUkpTWHpnV2FaVDBWdGtNTFgxdnRvZ3BsSFlQckJqaFFneHVqVElMWWRyX2lUckppYV9UeFdMR3FYQXBnajcxeV9BQ2FsS0gzRTNvVU0zQklqQQ?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Mon, 14 Dec 2026 11:58:53 GMT",
+      "severity": "high",
+      "found_at": "2026-12-15T09:53:28.779923+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "EU FINES DEUTSCHE POST $21.6 MILLION FOLLOWING INVESTIGATION - FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdFJhRENBNWNvUXZCTXhfNVZwRDA2TmtSYXRUSkdpUFZkM2JidzNJTldUckZ1a25EYXhSTk5SQ2dib0VXdDBYaHdvV2IxTUxvUDFlRnRrRGo0NzZoWGZTckQxbkxzYkJpSEd0WnotNFRoMV81dEcyVUV2SFpmbk9ZN2FVTkdCVVMtQy1qUmViQ1QySEhRSlF3dQ?oc=5",
+      "source": "FreightWaves",
+      "pub_date": "Tue, 20 Mar 2001 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-15T09:53:28.779923+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "German department store chain Galeria enters fourth insolvency - Green Street News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOanVkV045Z3lYWWVxQTZoWEVZQ0pTaG9RMHc0QVliQ01DU252SnhRYWhzWW9DS3FJOU5yR0JfNkd0aFlzQ1RadV9tYlVjeWtvWno4eE90TllIcm1mX2Qya01qb2d3ZXVmcTB6SS04QUs1dVJ6NlMxVS1jYWxrNU5tdjNyLTVUeWVDSHRiSVpWNF9vZnQybGl6YnI2VG95SXBK?oc=5",
+      "source": "Green Street News",
+      "pub_date": "Mon, 05 Oct 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-15T09:53:28.779923+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "More German companies filing for bankruptcy in 2024 - Daily Finland",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeDEwc0R0WWNsV0NmdnhnZnYwdFpuZG56V0hYbkkwTG1MQWxDNFJua3pUWFEwU0lwRWxIQUhFTERtZnROOU9lSHVjRlJqaXJpM3FYQThXY0RDcDZyOE5zM3M5cms2dTFKLWpva2tzc1ZyY0hKOGtUZEViZS13N3RfUFFheUxSMFZSaklQenB3Rk1wQ3pqbkhv?oc=5",
+      "source": "Daily Finland",
+      "pub_date": "Sat, 11 Jan 2025 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-15T09:53:28.779923+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Corporate Bankruptcies Continue to Rise in Germany - BGNES",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDJiQWQ3d2JhaEV1MldpQ1NGWjNFZW1Sd1lwWmgyOE9Pcy1TY2RSRC1PVzlaVG5zaVpKT3Jyd01DOXViZk4yMFU4SnFndzY2aGlsYmtJVUJrRjJ3dUlrY0VSczBuTG53a2VwNDZ2R2Q1R1VIdUFRX3gtWGU3SEJoWUlrSkRXdUE?oc=5",
+      "source": "BGNES",
+      "pub_date": "Fri, 13 Nov 2026 13:51:13 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-15T09:53:28.779923+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Black Friday: Verdi verzeichnet geringe Streikbeteiligung bei Amazon in Gera - Logistik Heute",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcDlDYi05OEtkV2lsWHVUVk94UVBDZVpQLV96aUhWMTdKY0tZWE1OMUpwbElHdTNCMFNtcUNnbEpvSVJXWTN4bEVvWHJsMVUySGptTGpxUjV2dGliOHR1VWRROXZkUF9mSjVteHVSeVNCeTktQjdnQzdYUng5UV9rRGJWNlY1d2g2bmJOZktDY3NjX1paby1RUlYxWUEwYmdaZEtWeHA3OW92WGhMMkV1ZEpESWtVUQ?oc=5",
+      "source": "Logistik Heute",
+      "pub_date": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-15T09:53:28.779923+00:00"
     }
   ],
   "runs": [
@@ -14548,6 +14602,11 @@
       "timestamp": "2026-12-14T07:33:38.936106+00:00",
       "new_signals": 1,
       "total_signals": 1468
+    },
+    {
+      "timestamp": "2026-12-15T09:53:28.779923+00:00",
+      "new_signals": 6,
+      "total_signals": 1474
     }
   ]
 }
