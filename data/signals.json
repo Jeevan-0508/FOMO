@@ -13346,6 +13346,33 @@
       "pub_date": "Wed, 16 Dec 2026 11:49:28 GMT",
       "severity": "high",
       "found_at": "2026-12-16T16:56:30.164557+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Gropyus Files for Insolvency at Several Subsidiaries After Funding Falls Through - www.trendingtopics.eu",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lU2xqVm85dmJqeUl0LVlsQWhoSnBXMnkxRkhIN3cxeHV2UXRVV0pINzlmRTlrd2lIMGRsalpEZTNIYW0wa0RXVi1fYzFlbk1mV0dZTzNZa0syTTJBNEFrcG1jdzlQc3F5WlkyTy1QUQ?oc=5",
+      "source": "www.trendingtopics.eu",
+      "pub_date": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-16T23:54:09.765836+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Germany Has Enacted A Supply Chain Law Focusing On The Prevention Of Human Rights Abuses - Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSkNhWmlLbHdDMjAtSVhpSkR1WUxSNy1Fcnk3WU1IdFVXY2hBcVBydWdkNWZpQUJuT1BsX29EYi1KdUsybWZXQ1NCS1NUcW9TYi1qS1Nuc3lQTmQ0RXFNdkdyelZTQkt0OUZ5ZDV0ZEJpNEtRNEtXeVhlRUJxamtYd1hHQ0RJdXRQMnhZd0dlVEllUS1mRUhjMkxiY2ZjZU03cWlzQ1N2dl9qNEpLczlreGlkaHItNzBVRUVMVzU1T1VLN2hsUmJ0ajg0RVRkQm9sXzBTRkdrTTV6WWg5dlRZcTBvRjZONG5JZnRYRlFtTQ?oc=5",
+      "source": "Legal 500",
+      "pub_date": "Sun, 01 Nov 2026 03:00:17 GMT",
+      "severity": "low",
+      "found_at": "2026-12-16T23:54:09.765836+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Gegen Krieg und Waffentransporte: Hafenarbeiter streiken in 22 Ländern - Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWlUtQk5STzhDc2xCRTlURkJwc0xiSl94X2U5WVB3NzdJdVFOZnpQcWRFYV82aUt5bWpGM1lDeXZIbUVsNTNtNWlDbzVEOVdjd1k1dG05UjlsY2JzZUdMZVg0STFZY1JNdm9iMTkzcmtVdzJwbUJlaEJjM1J4WnNZNmIxN05JMlF1MUlkUlRYNUlNckNRdjUxbVdVZF9Ka3dXb3pjTXJiQQ?oc=5",
+      "source": "Euronews.com",
+      "pub_date": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-16T23:54:09.765836+00:00"
     }
   ],
   "runs": [
@@ -14698,6 +14725,11 @@
       "timestamp": "2026-12-16T16:56:30.164557+00:00",
       "new_signals": 2,
       "total_signals": 1483
+    },
+    {
+      "timestamp": "2026-12-16T23:54:09.765836+00:00",
+      "new_signals": 3,
+      "total_signals": 1486
     }
   ]
 }
