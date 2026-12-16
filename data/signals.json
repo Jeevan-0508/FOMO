@@ -13328,6 +13328,24 @@
       "pub_date": "Thu, 26 Nov 2026 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-16T05:46:35.004240+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Wie Frachtenbörsen Betrugsversuche erkennen - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUkZ1czVGMnhFeU1xeFNjeWFNWGdBOXVXUGVJd09aaUxqcHE1QllPb194NkJVZ3djZnpsRml1MHRGeDloNXk2dlpYX3Z2SU9zS1VFYUs3V3VsdjdXMWJGdG0xM2dyYzZjTTUzaTBJcS02VHpKLU14WU04YXhHMThUeFln?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Mon, 14 Dec 2026 11:59:12 GMT",
+      "severity": "high",
+      "found_at": "2026-12-16T16:56:30.164557+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Logistik-Unicorn: Berliner Start-up Forto meldet Insolvenz an - WirtschaftsWoche",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ2xqTVR1RG80a2prb1VaSkVVYXgzb1JtZ0Y0clVZMGJIOHpSZ21LUmNTdHRhWTRTTDduT2RzdUR4Z1FxeXEzOWN1alJOVmowMUFaNmhUMDJUSG1GdXplaTlJVkFTaDlHdlhtVFp5elRyRTZPRGZhVzFKaXJrNU5ROWczTkF2d3dXcFM2YW9CMG9ibXRQVm1yR012LXYyV1NaWGg5dmtybmZXQ0U?oc=5",
+      "source": "WirtschaftsWoche",
+      "pub_date": "Wed, 16 Dec 2026 11:49:28 GMT",
+      "severity": "high",
+      "found_at": "2026-12-16T16:56:30.164557+00:00"
     }
   ],
   "runs": [
@@ -14675,6 +14693,11 @@
       "timestamp": "2026-12-16T05:46:35.004240+00:00",
       "new_signals": 7,
       "total_signals": 1481
+    },
+    {
+      "timestamp": "2026-12-16T16:56:30.164557+00:00",
+      "new_signals": 2,
+      "total_signals": 1483
     }
   ]
 }
