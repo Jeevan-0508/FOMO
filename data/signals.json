@@ -13472,6 +13472,24 @@
       "pub_date": "Fri, 30 Jan 2026 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-17T21:55:14.377202+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Former $2.1B digital freight unicorn Forto files for insolvency - Dosya Haber",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVjZiVENlbGg1QmNlQk9nX1NmU3ZNLXZ5b2ZWWEFULUZ5azJfc00zZjUwZXlGbHl6dzlHQ1oxd2RHbzNlREZKR3RfS1MtR1IyeXBPcUU1NGJaRC1zVGkzLWpXVC1RZHdBb2lVLXJYTnZza3ZZenlyNDgwTU83YTFSNlhEMEVoRGtfZm5MOURRLUticGNTSzJJQ052X3liN0MwdWo0c0VJREU?oc=5",
+      "source": "Dosya Haber",
+      "pub_date": "Thu, 17 Dec 2026 17:28:08 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-18T04:49:58.808875+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Many Vietnamese businesses unaware of EU supply chain due diligence regulations - Vietnam Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3N6RmlZUU1iTThpTkp3b0FWamlCYWUyZW1RT282N2Z6czdTcThUOUlVS1lMYVl5Qy1CMDVMZHhQNzFSYlE2czJlSnNFWXQ5S0JSMzlNOE5Pc21IdGE3T1VrVG5icU9RY0F3U1lIZFZWcDdHa2NPa196VTUxdTVna3loaWVabHlxaHhBNXZ0YlJBb1dZT281V0VMbDI5d3ZLQVNYTy1RSzhEZk0?oc=5",
+      "source": "Vietnam Economic Times",
+      "pub_date": "Wed, 22 Oct 2025 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-18T04:49:58.808875+00:00"
     }
   ],
   "runs": [
@@ -14839,6 +14857,11 @@
       "timestamp": "2026-12-17T21:55:14.377202+00:00",
       "new_signals": 6,
       "total_signals": 1497
+    },
+    {
+      "timestamp": "2026-12-18T04:49:58.808875+00:00",
+      "new_signals": 2,
+      "total_signals": 1499
     }
   ]
 }
