@@ -13490,6 +13490,51 @@
       "pub_date": "Wed, 22 Oct 2025 07:00:00 GMT",
       "severity": "low",
       "found_at": "2026-12-18T04:49:58.808875+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Cargo theft across Europe region can cost almost €2.0 million every 24 hours - Air Cargo Week",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHNWQUJNeDhiME5OWGVmZUE5aS1rWDlXMVhIalNQYTl4N0ZiV1NzNE85MWVEMkp4THlCbXN4el9YRXFtLUcxc3ZsLXpBQkF2S2tnQjVSV2lCYWlQM0dwVWJtSmhSTUFFanBtNm9pYjRLRTFKNHAtcTdyNWg3cXJjRGhlQ3VqeU9uNVkwWDkxN1YtTkNXTU5jVVZYWF9CcUlxVnR2Zg?oc=5",
+      "source": "Air Cargo Week",
+      "pub_date": "Tue, 29 Sep 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-18T12:21:06.643497+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Frachtbörsen im Visier von Betrügern: Zugänge in der Spedition schützen - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOenlFWE9oZDROX3k2MU9MenRQREJldGJSQzExVnI2RUZGWDdtMWhtbFhHcklWYWxsd3ZnNW9aZUhIbEpuY0FaVGVsMW95ZnZTenZ5bjJDaHRuc1ZZbTRYamZCVmpma2pnWUZlNDVKUWc4aUlMUjJOeVZubk91ay10cGN4aWNZZ3ZLYzBreFpLMGFMUEhScW1uMDUyMGxBUGZyQXB4M29R?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-18T12:21:06.643497+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency - FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONmtNaHpzY0dEa0JfSDlCZElUbUtQQ3U0alpwemRZVDRkUTVaSm9rOVgxcklHRXp6ZEhBQWtNZTJkMVNwdElqWWNnUS1PTF81VUhtWENGWjFibl9jTk5wSUR6QzBORUloV0lydEZDakF6N3BwZlFHVE9YR1VHRHNiR3F1YVVEME5SRC1tQjdDdmI3cDd1eXFIcl9UNm50U3psLUR6VTd6SG13Tk5HN1NjbzhzdG8yV3JXTk1Bdg?oc=5",
+      "source": "FreightWaves",
+      "pub_date": "Thu, 17 Dec 2026 12:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-18T12:21:06.643497+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Einst 2,1 Milliarden Dollar wert: Berliner Logistik-\"Einhorn\" wohl insolvent - T-Online",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdjNaZHpEVDdjRDVRSmtoV2hGRWN6V0NOa1BuZXV4T3d3SUV1OEVoenhZYUotTE04NUZHRGJmUjk4SHh2THdLeVplUm80YTA5QWQ0dDRMc2doNkxiSWlOQUNMM2RqMDhMTlBwdS1XNE5ISktFQkZJd2VoNGU5QmtNR1pGUGYxMWlMUjRRd09WNG1fcFV6Yi1BT28xRlg4dUo3UFdXODJOcWlXRy1ZU1NvUTdlT3hSWm9rbkJ3MDZlWGwtdDhnVnYwOWNwUWRNTjZQVFE?oc=5",
+      "source": "T-Online",
+      "pub_date": "Thu, 17 Dec 2026 19:01:17 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-18T12:21:06.643497+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Macroeconomic effects of rare earth supply disruptions - CEPR",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlc1SlZXazBRenB4U0JGU1pCcXNCTGRYT1hxSW9oWEQtb01IQ3JOc0pURi0xeHFIcUc2TjlVTXdoTlFrU1ZQQ1hTN19KcnF3NThoQV9zQ1l5T3c3RVlSOHRmSEVqcEQ5NkRRZUpEcGstMExsdlMtR1EybTUwRndQV2tYd3hBQWtTbmc?oc=5",
+      "source": "CEPR",
+      "pub_date": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-18T12:21:06.643497+00:00"
     }
   ],
   "runs": [
@@ -14862,6 +14907,11 @@
       "timestamp": "2026-12-18T04:49:58.808875+00:00",
       "new_signals": 2,
       "total_signals": 1499
+    },
+    {
+      "timestamp": "2026-12-18T12:21:06.643497+00:00",
+      "new_signals": 5,
+      "total_signals": 1504
     }
   ]
 }
