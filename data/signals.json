@@ -13535,6 +13535,42 @@
       "pub_date": "Sat, 14 Nov 2026 08:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-18T12:21:06.643497+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Trustd bringt Know Your Carrier auf den Markt, nachdem Kosten für Frachtbetrug sich in Europa auf mehr als € 1 Mrd. belaufen: Pressemeldung - News.de",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOb3JtSTJOSnFzRjNPcWpRaDZaNG14Uk9aSTZxR3BjYmxOdDNzTDZPTE9yUkQyZWh5b0d6Q0xRbUEtS3YyYUZmcmRZRmNhS0U1RVhXXzAtWFVqVXhBR2QyYU1zNWdaNDBibHRGVUcyY3FkMXJrMzFhYXdmcHBicm1mVGpCbGYxNTVHS3ZDdmRubXdNSF8waUxLeWtPS0lTbUhWR1k4TG8zQXhOTXl4S3E5dmZJYWVsU0Zhek5Ld01UT1Q1NDRicmRDOEFWOG1WMDNQVHBzWlJ3aFZ5WjFjMENCV0FvQ3JYVmRiSS1Cc0RJT0VyZVBYYWg2WXRERkhSRTV6WWx1WkU2WV9HSGFPbHdjNHJB?oc=5",
+      "source": "News.de",
+      "pub_date": "Thu, 11 Jun 2026 07:00:00 GMT",
+      "severity": "critical",
+      "found_at": "2026-12-18T21:46:08.853501+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "100+ jobs saved: Aventra completes takeover of insolvent Betz International - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RdWhIaVlScVdRLVJXbVMwLWFSX1VxUG1oU08xV3hZdEs0b0tTUUZRODF4aHIxWWktb25NQ1pxOFZ5VmFNTFVJejB6bzkxY0RhdWJ5SFZFSW1EaFhhd3YtdmJYU19RXzJDNGpDbkVrVGk4dw?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Tue, 15 Dec 2026 10:30:08 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-18T21:46:08.853501+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Niederlande: 44 Prozent mehr Insolvenzen bei Frachtunternehmen - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0VqTHRoV182YlFVS1Znak1KQzlFazE2eGpXY2U5a012a1Z3aF83azRWcjJtY2FPWWdMNWV2VTREcm5faHY5NVo0YXJYM0gtVU4zT0g3d2l4cXZpWnBhYS1EMTBLUmp4UjZ5a0tSSmhMX3BFVWdMZkJTRHpvY041bmlsamJRNUFYVDRRYzNKTzNyS0JT?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-18T21:46:08.853501+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "From Disruption to Advantage: Supply Chain Resilience and Decarbonisation in Europe - Euromonitor",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNfY0NpYW1zUE5DOEM4eHp4ZGRUQkNTV2V4M0xLa2VpOUFESjZLMjRVVGFobXlZTUZiR0NjTEhyVzRqcG5QblVhTzBlelN1Vk90bEFQeDBtLV9zdHlUQnc4UlBwUzNacGh6WHdUQWEyYlhzYVhZYlduclZBNTVFXzJPRkdwZ3dPalhKTWo2WXdyUDlXRTNFV1BweF9EMExraG14RkctckNMUUxMYjNobzFnNnlXMTVvelE?oc=5",
+      "source": "Euromonitor",
+      "pub_date": "Thu, 11 Aug 2022 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-18T21:46:08.853501+00:00"
     }
   ],
   "runs": [
@@ -14912,6 +14948,11 @@
       "timestamp": "2026-12-18T12:21:06.643497+00:00",
       "new_signals": 5,
       "total_signals": 1504
+    },
+    {
+      "timestamp": "2026-12-18T21:46:08.853501+00:00",
+      "new_signals": 4,
+      "total_signals": 1508
     }
   ]
 }
