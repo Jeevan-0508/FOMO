@@ -13742,6 +13742,33 @@
       "pub_date": "Mon, 09 Aug 2021 07:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-19T11:45:09.170881+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "How to Stop Cargo Theft From Stealing Your Profits - SupplyChainBrain",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSGNPdXJIaDdIaEFjOWFIOEFWaG1YLUpzbW5OTGd3dWtYQ1JwQlNsdThRX0ZUMnlzZGRVMFcwY3V1a19GY1V6YzNRZUYwOHVVdHpMcnZHRklfYzI4UmU1SzVtSXZLOTZWMzl2cFZsYXVXUnJYeVczcU9laHBKVGluOHBodlRCVTVEVHJ4RGNhV1Z6UGlKd3U3aHA2bzZGd09oUXhDb09FM2FiR0RWZ0p0VzJMbDBldG5JQTlXZTd3?oc=5",
+      "source": "SupplyChainBrain",
+      "pub_date": "Mon, 26 Aug 2013 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-19T21:03:47.155628+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Petrotel Lukoil in bankruptcy: 460 Romanian companies on the verge of bankruptcy, TSL industry on fire - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeTNKbThEd1YzZ0Z0ZUNDaHFUZUVIYTRUaWZvdUhmODJEZ0xwR1BFQjJwVmE1VjVVOUcxNHJMeFY2VVozVmRBQmxEVkxlRGtrbUxkVEVJRFJxbzJuYXlKWnExMVotSlZFNWZyN1ByQzdQeVZhXy01ZDNmd0NGMWVaU2xldFRTX205Z1B0V1h3ZjFNQk5DUUNkb0FCZ3lYQ1RsXzQwWnRrZHN4Mk1IN2RIelRQdHJNYU1jRnN1MnM1V2IzTmFGc0N0ZFlBVG0?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Wed, 16 Sep 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-19T21:03:47.155628+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Auswirkungen des neuen Lieferkettensorgfaltspflichtengesetz - Wolters Kluwer",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUjNhRlAyTnBVVG1tRC1KSmtiSDJlUE5GaV84cXZ4Y2FKVHZOeUloTVkwbndPZDJvME9tSzZnLTdBd0w4X2Q2OEoyb0dSV0ZqMTlkcnJGNmFIRjlsNGtqaXNwN1JsVkw5cERoVGZlUzhTRTFWMTMzbEpWT0hDRG8wSHJKcF9tSVdOTllaN0p2WGxTS1R0UmVOcm1KSk4xX0tQQVlhaWxMQQ?oc=5",
+      "source": "Wolters Kluwer",
+      "pub_date": "Mon, 16 Jan 2023 08:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-19T21:03:47.155628+00:00"
     }
   ],
   "runs": [
@@ -15134,6 +15161,11 @@
       "timestamp": "2026-12-19T11:45:09.170881+00:00",
       "new_signals": 2,
       "total_signals": 1527
+    },
+    {
+      "timestamp": "2026-12-19T21:03:47.155628+00:00",
+      "new_signals": 3,
+      "total_signals": 1530
     }
   ]
 }
