@@ -13724,6 +13724,24 @@
       "pub_date": "Wed, 16 Dec 2026 05:40:57 GMT",
       "severity": "medium",
       "found_at": "2026-12-19T04:40:50.269932+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "DB Cargo cuts 6200 jobs: What does the job cuts at Germany's largest rail carrier mean for European logistics? - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNVBzQml6YnZKRi1rUHhmV1JDWkRJcVViOEpVS0pFUExlT2ZuMzd4NWZGZ0VWeVMzVnk4eHMtd01aRy16MThiVWFDeVFWWU0tekFsNkdGQjRaZ2QzaUM1ekM0azRkSDdLYUZ5VTFCVzZBZ2xVUmw1Nzl0WGQwWlp4SUFJOXlBUzJkdXV4MjFhT01haTJEYWRLQ3hzOTU1a2U4NjlvZWFjaEk5YzFKeHgtNC1QOXA2YkgzUmdvYU0yMEZ5d29maDFwdWg1ZXg3eE9YOS0yajc3VXJ5aUJ2b2lJX240OEpmcVV5cEZwUlAwQzVKWTlSbnB1M3RB?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Tue, 23 Jun 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-19T11:45:09.170881+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Crisis as a Catalyst for Change: How automotive companies are thinking about and building a resilient supply chain capable of powering a future of electric vehicles - Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3pRRzdiMHZsaU5WRWREdzFQLUd1SmNtS2dmWW5NdGNPYUhKcjZoTGRuSlhkWWZ4LWJBbUdWYzNTZ3JTSEFSeUZCdHpVZzJVVHJfWHhfNTB5QlE0U3VDbmwzM1VybWc0M2RvcTIzcVFNVzFOUzM2bzJ5enI5UmpxMUdvZDQ4QVg0b1VxelVxWWY0Y3AwRzloYXQ5QmtibVNPcTdRcVhVSFRmS0Y5SjlSQ1RDWVpKZmJHdFc1SHg0eFFMVDA?oc=5",
+      "source": "Automotive News",
+      "pub_date": "Mon, 09 Aug 2021 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-19T11:45:09.170881+00:00"
     }
   ],
   "runs": [
@@ -15111,6 +15129,11 @@
       "timestamp": "2026-12-19T04:40:50.269932+00:00",
       "new_signals": 17,
       "total_signals": 1525
+    },
+    {
+      "timestamp": "2026-12-19T11:45:09.170881+00:00",
+      "new_signals": 2,
+      "total_signals": 1527
     }
   ]
 }
