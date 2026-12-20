@@ -13787,6 +13787,42 @@
       "pub_date": "Mon, 12 Oct 2026 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-20T04:29:38.053907+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Germany breaks records for business and enterprise bankruptcy · EIA - eia.media",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTBFaGMycGNqWS1zcUozNGROU01tWmg5T3c0M2E5aTFSRUtGV19IU2prZ1N1UjlfcVE3cFh6SnBjZEZuZml1czZFQ1FXR3JrOUJIVzNOM2RCTlVfQmEyU084MUlucDNwWDV1SEFXQ2QxM1phcXJtT245VlFseTkxcmtyNlptYlo2T250ZXd5d3BZdV8zcXVmR0NZNHlzUQ?oc=5",
+      "source": "eia.media",
+      "pub_date": "Fri, 09 Oct 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-20T11:52:34.532825+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "French Port Strikes 2026: Logistics Paralysis in Le Havre and Marseille Hits Supply Chains Across Europe - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb3h4QmQyNnBmai1IUklVUGtMLVh5Y3RUTDl2WEhnYTBFUUN0MHRURmNubFVjbFRJNUpIVmtDWXEwSFluSHYyQXBHdGhlMy1XUEw3Z1VGNURJMDk2VVplY21aRnkyeUdOMlFCRjJSOEhJdjNuNzZSM0VWZGpUTy1qN0dybXVyV2hYYWFKNzhkQUlOenlmcWdNX1pjOElPSWJVdk01N3NMUkRQREh1eEV6NVBfcWNWNWJ4dVppV1EwdGd3RTU0RmJzMEU3WDZkdk96REN5U3Fn?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Fri, 29 May 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-20T11:52:34.532825+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Die Insolvenz von Ziegler Belgium: Ein Dominoeffekt für die europäische Logistik und eine Lektion im Risikomanagement - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZFA3Zmo5MFhZWV95YTJBa3J1SmRYNVhENHJ4MDUyci1jQ0txSkJnMlZLQldJbHFQS2JJZXEzU2xVTDNVb0xCMWRtSnhiQW1jN19PYWJoeG1UTFhGNExXMUNIUUxJM1NtOWpPdDVJSWx3OXNUS0tJYm04WTFYUTNZWXp3MzVNT2FqYkFrQXE1NUhqdE5wano4RE1QNkZBRl8tS21fdjEzVGZ5U2xncWVNU1lud1cxUy16cVN4ZkZTTG1pN0dmbFFwVWFKZzRGZUM2cDRFelZwMGM5R3dNSUtIQ1hmQi03QQ?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Tue, 02 Jun 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-20T11:52:34.532825+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Tarifkonflikt belastet deutsche Seehäfen - verkehrsrundschau.de",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHBxZTVnSjMyLVJKNWlmbUdzcExicVYyT3BJQ3JGSEhJMm5za2dTQ1lGMWpYdWRfNElTVkpyY2JUWlpyc3h6SmFnbndMY3lVUlpYcUFvM19Eay1fdmVwUTZyV01RX3Zvb3hSUmxpaTNrWEJhaWdjVDRGeE5RQ19qT3B0REl1TXZJUlZjcU5Qb1k0WmFibGtvTXl4dUt5d2xOcHNuUUI2ZHdSZTBsZE9IRk96dw?oc=5",
+      "source": "verkehrsrundschau.de",
+      "pub_date": "Mon, 07 Sep 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-20T11:52:34.532825+00:00"
     }
   ],
   "runs": [
@@ -15189,6 +15225,11 @@
       "timestamp": "2026-12-20T04:29:38.053907+00:00",
       "new_signals": 2,
       "total_signals": 1532
+    },
+    {
+      "timestamp": "2026-12-20T11:52:34.532825+00:00",
+      "new_signals": 4,
+      "total_signals": 1536
     }
   ]
 }
