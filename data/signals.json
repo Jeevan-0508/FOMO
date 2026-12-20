@@ -13823,6 +13823,15 @@
       "pub_date": "Mon, 07 Sep 2026 07:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-20T11:52:34.532825+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Cargo Theft Continues to Plague Freight Shippers, Study Says - SupplyChainBrain",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRkZ1RUZUZEhkLTZlcXdtenVvWDdERF9BN3R4bXk2SEhQRHVxT05KMmVtZGJSYnQxX2ZkUkNoUEtZUThCejdoS1RZblRENE1oTjZfTUoxN3RiNlE3MG10MzV6N0hIMGlZQnM2Y1ZiSFY5d19BWHJNam1Xdm9kRUczVnE0MnliRVB1YUFLaG1HUEVST3ZxX01ncGY5TGNPWmVqRFVZMmwya1VJRmQyaVJPSEM5ZVR4WEIzcUVwbk9jRkQ0VHlxRmVtemdWOXZ3MWpFZEFGMWZ5SzU?oc=5",
+      "source": "SupplyChainBrain",
+      "pub_date": "Thu, 01 Jun 2017 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-20T21:20:31.316372+00:00"
     }
   ],
   "runs": [
@@ -15230,6 +15239,11 @@
       "timestamp": "2026-12-20T11:52:34.532825+00:00",
       "new_signals": 4,
       "total_signals": 1536
+    },
+    {
+      "timestamp": "2026-12-20T21:20:31.316372+00:00",
+      "new_signals": 1,
+      "total_signals": 1537
     }
   ]
 }
