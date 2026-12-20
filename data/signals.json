@@ -13769,6 +13769,24 @@
       "pub_date": "Mon, 16 Jan 2023 08:00:00 GMT",
       "severity": "low",
       "found_at": "2026-12-19T21:03:47.155628+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Fresh start with 36 stores: Pepco Germany ends insolvency proceedings - FashionUnited",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSE40bHNla0p2MTA2bXNYVXQ2Y080UnJLam91ZDRLaUhGeExGR0pqVmsyMEIxTkNCRlFwaGdNcmJYSWhWY29pV3VkRHpheDJVRWRLRng0ZS1UNTVtR0RQMVgyWWFOMk5DWmhoWlJIaTNLQ256RkhBMmFOOVV6aWR2Rk9Jc05HSkRHOVgtTGNpUTM4TkFFaEZLMGhEZkJhMmNNaURndE9paDBaSFdveHdnTWthak9kajUzYUI3VXFZRQ?oc=5",
+      "source": "FashionUnited",
+      "pub_date": "Mon, 23 Feb 2026 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-20T04:29:38.053907+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "‘Unprecedented’ Cyberattack Targets French Supermarket Fridges - Time Magazine",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd0RCeFpEOUJSWTRzYnhmX3I4Z3F6XzFDMThZdnlIM2toSlR0X2lPQkZTUGVENTRfTXFVQWFxdHRaQ29LcnBSdS1CUlVtdUlXaU9lVDlJbDdFdzZhYkJMYkdSaUtRQVJiaFlXZHhFWmVsNWVvZDdHVkZXY3Zuc0hnNV9DZ0xJTnBTUEpVZ3hsejdXWjBCc1BRYm5pTnROWUhpRTE1dXQ4dHN3RlZsOEEw?oc=5",
+      "source": "Time Magazine",
+      "pub_date": "Mon, 12 Oct 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-20T04:29:38.053907+00:00"
     }
   ],
   "runs": [
@@ -15166,6 +15184,11 @@
       "timestamp": "2026-12-19T21:03:47.155628+00:00",
       "new_signals": 3,
       "total_signals": 1530
+    },
+    {
+      "timestamp": "2026-12-20T04:29:38.053907+00:00",
+      "new_signals": 2,
+      "total_signals": 1532
     }
   ]
 }
