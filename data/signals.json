@@ -13832,6 +13832,15 @@
       "pub_date": "Thu, 01 Jun 2017 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-20T21:20:31.316372+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Payment crisis in Europe 2026: 62% of companies are late with payments, Poland among those at risk - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRVVhVnUzSHVYWkljWlJqVHFyWnBoVmtJRWRIQ2xtdWZwdUhDOTU3OEpkaDdhM1paV3pNckdLYndXQ2VhRkplQzJ3WU9DOG9CZ2xxYVFMbjRpRUR0b1hmM0VPTWE0U2xhc2tZYXRScThELXV6c1VjXzhldk02aTNTNjJaaVRiU3ZrTDhXYXByNk45M1lJR0hEU0ZNS1dwVTIwU0xtb0tDWElHMEZTbmlhdTdnSHVFNEdSc21BVXd5MXBab3duck54U2lyRQ?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Thu, 30 Apr 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-21T04:55:55.073049+00:00"
     }
   ],
   "runs": [
@@ -15244,6 +15253,11 @@
       "timestamp": "2026-12-20T21:20:31.316372+00:00",
       "new_signals": 1,
       "total_signals": 1537
+    },
+    {
+      "timestamp": "2026-12-21T04:55:55.073049+00:00",
+      "new_signals": 1,
+      "total_signals": 1538
     }
   ]
 }
