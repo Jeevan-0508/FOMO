@@ -13841,6 +13841,42 @@
       "pub_date": "Thu, 30 Apr 2026 07:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-21T04:55:55.073049+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Industrial supply chains in the sights of cargo thieves and fraudsters - Heavy Lift & Project Forwarding International",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMmtUQ2tEVmF4amJzMkdxQXlDaVgyWWVQZzZSdWktbnp1cjZfVUhRVW9nX1BEejBJRWktTXFYMi1sVGR3MDh6eVNacl8wNlFQTHlMa0RCTm8zMzFSWmVGc0FGSXctRnNTdTJEY0tCQmsxMUJoZEZUOFJyeG5yZEs5cm15QWlTdkw1ZmZVRW9ycFNsTFZLQnRvNHF0TkNOX0E3aktRdmtQYlBKclotX2ZKUXAtdFI0QkpoZHRxQg?oc=5",
+      "source": "Heavy Lift & Project Forwarding International",
+      "pub_date": "Mon, 21 Dec 2026 10:15:50 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-21T14:44:42.293917+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Marelli Europe in Chapter 11: What does the restructuring of the automotive giant mean for European suppliers and logistics? - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTHIwcENJaWwyeFd6N0hXQUxyUGszRXZMLTcyY0l5RkU1ZzhjNi1vNjZCbjVTbXpwLXJOSzgzOGR5eHlkakptczViUGFfeXQybWpSSEk3dEtOR0ViM2ZRLXFQemN3WDc1ZWZKZkFDa25vYTNTYXJ1TXJkX1U0c1pFNy0xTTN0Sk51TWYzVERBWlNOWmdIYWoydC1vZGZremo0QzZUbHBGSlhqRnNyRURVYTJGbTNUVnRFQ28yZlZOdWNqZUFjSXRtZjl0X3NINnlaS2VqdTJ0ZWFXelM5Q0p3QUxtdzFmaVFyUUE?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-21T14:44:42.293917+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Forto: Insolvenzanträge und Suche nach Käufer - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWkRaZ2FoZlhCZ1dsT3QyTTVDZ0JFVWVMT0NkNGRqeHRVdjRscFlRVGZxay05T1JVQU85THZ5ejlFNUlzai1DYzBPZUZTMjdtS1lnNzBNNXlVU1VpMGJKTzJkQTlQQmtRODBCdmdvZDlPeEhlcUkzWG5pZTdIQ3dxakZGZVMzUHpsN0N3?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Fri, 18 Dec 2026 10:51:31 GMT",
+      "severity": "high",
+      "found_at": "2026-12-21T14:44:42.293917+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Verdi ruft zu Warnstreiks in Bayerns Logistik auf - verkehrsrundschau.de",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORGU1cHRuZmdKdENFeHRaQ1B4TXdNZEVRekpKekg3TF9fa1F4SHRueUoxd2hhellDUmd2Y1pMenRhbmc2dGNmeE1QQkg0bWF3SUZLaElPbDNuRUY0MTlxc2pKQldqVEpHdXNwVnk2Rm1RajdaLU5XNS1NV21vQWZha1NlVVQ5TnE0VWtpYldsSF9ZZGc0MWpQOS1EVlhNS3hqZ3ZkWXVSVWtVYzROaVppMmk2WkppWnl6djFIWF9R?oc=5",
+      "source": "verkehrsrundschau.de",
+      "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-21T14:44:42.293917+00:00"
     }
   ],
   "runs": [
@@ -15258,6 +15294,11 @@
       "timestamp": "2026-12-21T04:55:55.073049+00:00",
       "new_signals": 1,
       "total_signals": 1538
+    },
+    {
+      "timestamp": "2026-12-21T14:44:42.293917+00:00",
+      "new_signals": 4,
+      "total_signals": 1542
     }
   ]
 }
