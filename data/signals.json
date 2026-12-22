@@ -13877,6 +13877,15 @@
       "pub_date": "Tue, 01 Dec 2026 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-21T14:44:42.293917+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Nach Insolvenzverfahren: So stellt sich Duisburger Stahllogistiker neu auf - WAZ",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcGJrdTViRzhoTEpINTRFZ19QalpRNzMyek82TTdiTXQyU0dWNWFxLTYwd2hVdnNJdFdDWV9wTzJ4aWM3WWRFNVp0MmthNmtBYnZ1SUVsNjhwTGk3dU1teUFfUVZnd1JiZWdzWnlpdnNFZlVoT0RJWTZrZW1ha0NzdEZRUnhDRTJTNDM0bW94aTVUY2cxVUNaczlnVTlSSi1MX3EyZkhZU2ROcTlCblpuOXJKWW1udGhPdWJ1ZXdxNDB1U3laR2NmYlVFQQ?oc=5",
+      "source": "WAZ",
+      "pub_date": "Tue, 15 Dec 2026 05:33:00 GMT",
+      "severity": "critical",
+      "found_at": "2026-12-22T00:17:03.163152+00:00"
     }
   ],
   "runs": [
@@ -15299,6 +15308,11 @@
       "timestamp": "2026-12-21T14:44:42.293917+00:00",
       "new_signals": 4,
       "total_signals": 1542
+    },
+    {
+      "timestamp": "2026-12-22T00:17:03.163152+00:00",
+      "new_signals": 1,
+      "total_signals": 1543
     }
   ]
 }
