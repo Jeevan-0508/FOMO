@@ -13886,6 +13886,33 @@
       "pub_date": "Tue, 15 Dec 2026 05:33:00 GMT",
       "severity": "critical",
       "found_at": "2026-12-22T00:17:03.163152+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Kontinent Spedition aus Jena beantragt Insolvenz - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SdmVRcFdqeU5VZnltbEtUejdpLUp2NnBqT19rX1ZMVGdmeFBHZTBlN0dCeVlDT3NxcEE2YWJ1aUFRdGVKSEtuMXZMaF9YTE5XSDhNQW1WN2ZHWnhSRHJCeTFGN1M4TUJUUV9TNEU2a29rOGk5dkxvRg?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Tue, 22 Dec 2026 13:05:03 GMT",
+      "severity": "high",
+      "found_at": "2026-12-22T13:45:55.012985+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Das neue Lieferkettengesetz und seine Folgen für Versicherer - Versicherungsbote",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdTByTU1Qckw1bWlDdVJxcVlUbVE0bV8xYUtHV3RnWmRobi16d1FmU29CejM5YVh4SlN6ZVIwWlRudm1jWUFXa1M5TGJpdzJYeHFUQ0hmaDZrYkVnTUxpWTJRZU9GWWUyeHRQVnBraU1aNDMwWkI3eG9Qdi1Yc1IyMUpGbjBmN3A2WE1ZUUtiWGs3UmhGRXhleGJpQkdwMnRELVdTRGM0TXM?oc=5",
+      "source": "Versicherungsbote",
+      "pub_date": "Mon, 07 Nov 2022 08:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-22T13:45:55.012985+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "‘Maximum disruption’ in Strait of Hormuz as 16 vessels are hit during US-Israel war on Iran - Automotive Logistics",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUlJmQzB2cVlPNTB5WlNCTkk4dUZwQ3k3NXFnM3Nvc0V1ZEtJakRwSVBCRTJlUXoydVJUa19jU2o0dWY4WFBIdEhBSENVbWZPYVhYT0F1eHBSYVUyMlUtcHBZbmxhalZxU2IwdERVbWx4QUU0SW9jTGJ4aGJWd0NVUHctVnpXMkZrX2VhX01qVUczYU9xLTN4QUF2V2thb2d5LUU3QlBKd1dnYWlxazNJUlBfNW1nTlZFUkk4RmZseUZrcXpBZFVHbDlCSFMzQ09vS2ZiUWExcThHQTM3NkROSA?oc=5",
+      "source": "Automotive Logistics",
+      "pub_date": "Fri, 13 Mar 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-22T13:45:55.012985+00:00"
     }
   ],
   "runs": [
@@ -15313,6 +15340,11 @@
       "timestamp": "2026-12-22T00:17:03.163152+00:00",
       "new_signals": 1,
       "total_signals": 1543
+    },
+    {
+      "timestamp": "2026-12-22T13:45:55.012985+00:00",
+      "new_signals": 3,
+      "total_signals": 1546
     }
   ]
 }
