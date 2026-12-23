@@ -14138,6 +14138,42 @@
       "pub_date": "Thu, 17 Dec 2026 08:30:43 GMT",
       "severity": "high",
       "found_at": "2026-12-23T13:27:37.156012+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Forto-Insolvenz: Fracht läuft, 2022 noch 2,1 Mrd. Dollar wert - etailment",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVFNNbWM5Y0JncS0tVkdxMUN1V0ZnMmcxdWdGWXB0SFJ4ZnFKQ1Rqa2wwd2FfcXJiUm9oY0NHTG13TnVvVlhXNWpOTElOdnJ4X3RZQ2Yya3g1b0JJT2FCdUdvczNmMy1nWEZiNU41MkJ6X0xWRng5MElpNG5ocTFzZXNha0JZQ2M2eDZfdmZhQy1XQ0JpZVd5YlZHaFFDSlRxQUFzTGR2RU5zeThOdGpaUQ?oc=5",
+      "source": "etailment",
+      "pub_date": "Fri, 18 Dec 2026 06:09:23 GMT",
+      "severity": "high",
+      "found_at": "2026-12-23T22:44:20.277508+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Logistik: Großinsolvenzen 2026 über Vorjahresniveau - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nNGRsdmVlQ3JZeWNpdmJ2MUJVOUNTU1I3Q21RS2l4SEVlZFRmSzVIRV9obWVqclRXbXltTzBjMmdYcXBqY1hfM092bVJqaGlJaUxnZ3hLRFdSLWtPVXJkZUVrT2h6SGNXbk9sWmtDMWpVSGUxSklDZnVn?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Fri, 27 Nov 2026 04:05:27 GMT",
+      "severity": "high",
+      "found_at": "2026-12-23T22:44:20.277508+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Burkardt & Partner: Das neue Lieferkettensorgfaltspflichtengesetz - Investment Plattform China / Deutschland",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEZIa3MwWGZ2VEhfcjQwVVRmazVQVEhWT3ZrOGpaeVNoTy1fc21WMGN0a3NEWlhIZmlxN05ScFgtbk9hbmJITmhUejRwMkZIU1BDQUs1UkxxX2lPVjBUbXFGYW81RTJ6c3NzbDBlMWc5OTYwaFdpYjZFdy0wT2xWMjhzNFJiYXY1Z05nU2dER2VPNXBMNFFr?oc=5",
+      "source": "Investment Plattform China / Deutschland",
+      "pub_date": "Thu, 14 Oct 2021 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-23T22:44:20.277508+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Germany: Truck drivers strike to demand unpaid wages & an end to inhumane working conditions - Business and Human Rights Centre",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSVFySVBYeVFPVF9OdU40cS0zd0l1OVc5V0pLY3B3Mi1NOTJEd1lZZXNINFRLOWxzUmFRMExnR1NTeWJMdHpnaC1Yb2w3U3dzVENJMzBMNUpobWpVem9kWlR2ZDhqNUF1bVhkclhLTjJKckhZMTI2TnEyazg4TFp4SXhnaEpmVDlfdElEVFY2Q3VFenlPQ2pWMVBHNVUwb1dVRlNSMENTM0doLXZFWndCN3FxLU4yYmdOaFVzbm1uaWxzZXhQTmNXekFTMUhJOEIyNWVhMTNseDFwSURDTEgyYTg4ZUs4U0pwVGotRjQxYmVqOUxRRzdVb1NreDNoUGRRSFVuX1hQNUdSdzVDdV9GSVEtSGhnNmRpeDFNbXEtcDlrZHc?oc=5",
+      "source": "Business and Human Rights Centre",
+      "pub_date": "Mon, 24 Apr 2023 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-23T22:44:20.277508+00:00"
     }
   ],
   "runs": [
@@ -15585,6 +15621,11 @@
       "timestamp": "2026-12-23T13:27:37.156012+00:00",
       "new_signals": 3,
       "total_signals": 1571
+    },
+    {
+      "timestamp": "2026-12-23T22:44:20.277508+00:00",
+      "new_signals": 4,
+      "total_signals": 1575
     }
   ]
 }
