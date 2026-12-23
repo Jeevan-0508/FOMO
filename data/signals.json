@@ -14111,6 +14111,33 @@
       "pub_date": "Mon, 23 Nov 2026 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-23T05:34:44.945528+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "How NBI caught Metrobank executive linked to fraud - ABS-CBN",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRHp1R0ZXSzhyNUFONjFJeDJ3WXMxdGxnblAxZ0xxRHFUal9kZlZDMnRjWDFkTXowWTFlT0JES0F4UVFUSFh2eVMxem8yU2FseW5jRVNnYkRNMVdyVTRESjV4aVJncWVQNmZSQUJlMDQxTnpqOXZ0NHlObTJMVi1HRjQzSHM1RWV1LWJra1RUbWpGaHc1bnJB?oc=5",
+      "source": "ABS-CBN",
+      "pub_date": "Fri, 21 Jul 2017 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-23T13:27:37.156012+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Thyssenkrupp Imports Amazon Tin To Germany Amid Mining Pollution Probe - Pulitzer Center",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMl92ekNLTDVhSlBOZF83Qkg2bDA0bk0taWozRGlRZ3VrcDhJYlN6aVlMSDRlX2FITG9fQWl5a0NUQzR2ak1VLXdtZlVYZkItSDlzdl9RUVB3OWR1X0Vwb3NmZVJEaEU1SXBlMzJQU3FXRzVCU2ExMHZiOG9uVDVSWEV3azcxQV81WUh2eWpOWFpLZVBnaGx0S0JVeFZOcjFEaFRWZQ?oc=5",
+      "source": "Pulitzer Center",
+      "pub_date": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-23T13:27:37.156012+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Eine Woche vor Weihnachten: DHL-Piloten streiken - Berliner Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZGVRQVRCdVFIVlVfeDh6c1A5SzF4SWpOcTAzWUd1NTNPVTBxMlc3ckt1YWVmdlB3SnRxRTI5eFBLS0FXR3RYTGlZZ1A3dVFiVDUyV21FNG5vNnEyakJYTFFSRGd1amZRaVp6UUtVcXFlSVlBSGRaU0dodld5MWxiRnVaUWRPbjU0U1JUUmJfZTlKbzU2OHRQMHNvSDJFbWZaTGlWZnNOTzRJS1dVNE9QdE9JdkliMHBLdEFHaHlPci03QWY2RUVncl9FcGtMVkU?oc=5",
+      "source": "Berliner Zeitung",
+      "pub_date": "Thu, 17 Dec 2026 08:30:43 GMT",
+      "severity": "high",
+      "found_at": "2026-12-23T13:27:37.156012+00:00"
     }
   ],
   "runs": [
@@ -15553,6 +15580,11 @@
       "timestamp": "2026-12-23T05:34:44.945528+00:00",
       "new_signals": 16,
       "total_signals": 1568
+    },
+    {
+      "timestamp": "2026-12-23T13:27:37.156012+00:00",
+      "new_signals": 3,
+      "total_signals": 1571
     }
   ]
 }
