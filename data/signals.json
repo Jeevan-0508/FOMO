@@ -14174,6 +14174,15 @@
       "pub_date": "Mon, 24 Apr 2023 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-23T22:44:20.277508+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Investigation links German meat companies to possible land grabbing and deforestation - Sustainable Views",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMHdxSzRRRlJuLWh6eDQwQ01aNG12dWswWmEyS0h4QWxpNjF0NVhsdkUyRXRYZFJvY1NQWVlxakVxOVJ6NXRhV3lmdkNCc1oxQ3FsMGYtUjFxMkZhX0VRd2xmOVhIWWk4cHVhRXpqRUx2Vmh3TEZ6TDkzVXgzNDVNUW5USQ?oc=5",
+      "source": "Sustainable Views",
+      "pub_date": "Wed, 30 Oct 2024 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-24T05:38:47.285559+00:00"
     }
   ],
   "runs": [
@@ -15626,6 +15635,11 @@
       "timestamp": "2026-12-23T22:44:20.277508+00:00",
       "new_signals": 4,
       "total_signals": 1575
+    },
+    {
+      "timestamp": "2026-12-24T05:38:47.285559+00:00",
+      "new_signals": 1,
+      "total_signals": 1576
     }
   ]
 }
