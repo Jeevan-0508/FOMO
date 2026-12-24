@@ -14183,6 +14183,15 @@
       "pub_date": "Wed, 30 Oct 2024 07:00:00 GMT",
       "severity": "low",
       "found_at": "2026-12-24T05:38:47.285559+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Turkey busts Israel-linked 'scam empire' behind alleged $266m fraud - The Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejZ4bHhheHVpb2R1YUZScnk2ZXIyU3RuNTM3QWZyRGxuS0kzODhrUVdYcE1lMFdKNlp5VHAxN2ZLRGRuYkxXX2MzOFdKLUh1d1NXODFaWmNJTmdWZXprdFVYckJsOHZzdm1xOWhtVHJWaTd1YU9ZMDBQVE1LWl83ODBtNy1mUjE1T2t4ZEtISVYwSE91OFI2SVM3ei1za1g3a0tCUV9rVHJndFd3ZnNuRGNR?oc=5",
+      "source": "The Business Standard",
+      "pub_date": "Sat, 19 Sep 2026 07:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-24T22:38:21.718277+00:00"
     }
   ],
   "runs": [
@@ -15640,6 +15649,11 @@
       "timestamp": "2026-12-24T05:38:47.285559+00:00",
       "new_signals": 1,
       "total_signals": 1576
+    },
+    {
+      "timestamp": "2026-12-24T22:38:21.718277+00:00",
+      "new_signals": 1,
+      "total_signals": 1577
     }
   ]
 }
