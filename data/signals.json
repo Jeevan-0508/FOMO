@@ -14192,6 +14192,24 @@
       "pub_date": "Sat, 19 Sep 2026 07:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-24T22:38:21.718277+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Recent Developments of the New German Supply Chain Act - Morgan Lewis",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX18zZ01DMC13ZXZBUXpQYWRTN09Ec2dPV1VsNnNJZzVwUUdqcTVmeG13VnowaHlVTFlCSl9LZWs1eE1ZOFNDTkpXWE9HWjRwTFNpYVRuZ2pSZFllbEFqbjNPSGRwWVdqTV83V1NzaDd5ZUIyNEc1dy1Rbl9Wc3FlSDZhRGFOSG0xSzJTd1c3clhuRkF3ZGI4X24zVQ?oc=5",
+      "source": "Morgan Lewis",
+      "pub_date": "Tue, 08 Aug 2023 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-25T13:26:00.592192+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Lieferkettengesetz: Kritik an Entschärfung - Industrieanzeiger",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSjBKWEJKcUhQU1Z5bnA0bzVrUjFRaG95cTlNX0lfWUJwdnZ2VW9mcm55a18tUExXQUpUS3Riekx0bTVMUUdKSmdpdzdxY0RydW1RM21raFZqWkYtZTcwTWgzZUU4UEZ2VjBGMmhUZVVRVmRQT2F4NEt3SUxHeHRPRVBB?oc=5",
+      "source": "Industrieanzeiger",
+      "pub_date": "Wed, 15 Oct 2025 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-25T13:26:00.592192+00:00"
     }
   ],
   "runs": [
@@ -15654,6 +15672,11 @@
       "timestamp": "2026-12-24T22:38:21.718277+00:00",
       "new_signals": 1,
       "total_signals": 1577
+    },
+    {
+      "timestamp": "2026-12-25T13:26:00.592192+00:00",
+      "new_signals": 2,
+      "total_signals": 1579
     }
   ]
 }
