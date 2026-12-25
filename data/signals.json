@@ -14210,6 +14210,60 @@
       "pub_date": "Wed, 15 Oct 2025 07:00:00 GMT",
       "severity": "low",
       "found_at": "2026-12-25T13:26:00.592192+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Lost in Transit: Rail Cargo Theft Is on the Rise - SupplyChainBrain",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeEl2eFVSWFV2NEU3LTVvSlIwRDNDeHZKc2h4V0lzTkN1eU9lT3doU0ZyWUtxQXdzVk4wX0NGd2JQTUVzUDRpQ1FhMDVFNmNmSHVCZHl5QmRrREIyc0Y4b0dsSDBPekxKSHdNSktRUUtOVmdyV2tFWmptTzhGZUhVdFRlbXlhQ2VacHNDcVJ6VktwdktjT0FjUHNIZFpRT1Z1b3lPRTltZkVPZTcyazRmbWVVdkgyZThCUWNER0FNX3I?oc=5",
+      "source": "SupplyChainBrain",
+      "pub_date": "Mon, 02 Feb 2026 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-25T22:38:52.394266+00:00"
+    },
+    {
+      "category": "Carrier / Freight Fraud",
+      "title": "Crisis in Małaszewicze: Tax authorities freeze transport companies' accounts over customs fraud committed by others. The transport, shipping and logistics industry on the brink - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNaU82TlBzTnhxZVV2ZXRRUmdOMTVGSE9FQVZXSWxkVkFITF9jN1FEYl9QZGQ0akx2M09yRnVSVS1ISGIyd2N4cEtPNHlrQ3ZyQkRBa1Zaemc4Y0NUdkR4dURuZGxBMUdyajVFWXB4T096MXBIMmdBaDhaT2JYSnZGUGgtdUhaMDV3YmxEVTJlcWFZQ0hMVnpWN3JPb1NlbzlBM0RtN0xCWXZDUFpSX3BXZnJqSFl3dVFMMDFUY215TUlselNjT1J6QkR0ZEpBUDlzQ0d0TWZib2FjaXpqWDE5Qjc5OVFUdEc2R3E0eXRFZkl3MHh2Tk5hQ2ZCX1dRbHVSTEtzcFVvSXZOSS04bW4ycDZmUmUtY0VlVXR5U1pibThRd2tzQlRQWV9lSnA?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-25T22:38:52.394266+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Ein Jahr Lieferkettensorgfaltspflichtengesetz: Wie fällt die Bilanz aus? - Industrieanzeiger",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVjQxVmlNQzV2TVhjdnhwSzJ4NE9SZE5id1c1NWh1Y01GMFc3bjhONXVuVVY0eEk5bHB0RWlsdmo4N3B5aVFyclE0MGhkTmFLTjhCcUd3UzA1U0E3TVNIUjI5V2V4TzA3bUFwTG1vN2Rad1l6SndrTXhCZWRXb242SHRBd0xOWm14cmFtbGxuYV9iMlBHSGpOOXU4TERmRFZmSks0SF9Pc0EyZGpPS0RMa1ZIRFJQZXdkdDRCSkR6LWZ3MXRpOHdn?oc=5",
+      "source": "Industrieanzeiger",
+      "pub_date": "Mon, 05 Feb 2024 08:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-25T22:38:52.394266+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Lieferkettensorgfaltspflichtengesetz: Chance oder Risiko? - stores+shops",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0tFbWpaX2JJSXkyVVg5V3JWQjVqSFVxQkF5eGpMb05aU2x0dXg3ME9mQVAtY041MjMwazNRUDdnOGxSSGQtLXdzRlI0LW9HZGtQUldaemxfS0N6QS1zd09oMnd4OVhYOWF2OGVEakJydlc5Unc0NWNMV2VrWm9fcERvMVd2SjAxS29pMGJLb3Z3eTU0UE5Z?oc=5",
+      "source": "stores+shops",
+      "pub_date": "Tue, 01 Jul 2025 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-25T22:38:52.394266+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Update - 25 November: Belgium's strike action expected to interrupt Antwerp port operations - Kuehne+Nagel",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0lIaDZjc28ya0JTdnhPVEQwdjZYV1VkZV9YTEFYRGYtWlRCOWpqdnlEeldWQ0xtWHE5M3dPTXpjT3F5X2M3Ym5ZQUd0RFcyUFFXVTVpSE9RZEFKMXN5ZS11MEdPaks1UjJGVF8weFdya0R1VTFoZGZnbU5OLUd4Mzh3dURDTmE1WXpZRA?oc=5",
+      "source": "Kuehne+Nagel",
+      "pub_date": "Thu, 13 Nov 2025 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-25T22:38:52.394266+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Kurzfristig und bis Freitag: Lokführer-Streik bei der Bahn - Eurotransport",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMWQwaWJNT0x0bTRGOEx1NEhDQzJlNGJLZmczSVZJNzFZaUQxY1RjSFhWZ1ptdUg1b2VmM3NQYzdGVTlsQl9TaWRUU1pZbzFsV1ROQ0pTbWQxMERURFBnRWhWU2Y3X01xVVdxWDdDOEdDeHVNZ0tsb0dycS05eGZyWE53NF9fbWd1aXdVMlg5YVRxNndfRFJMNkNoQXJxallkZVVDclE1SkFSZ0hnY1dZNE1GX2NPNVNhVExuYg?oc=5",
+      "source": "Eurotransport",
+      "pub_date": "Tue, 10 Aug 2021 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-25T22:38:52.394266+00:00"
     }
   ],
   "runs": [
@@ -15677,6 +15731,11 @@
       "timestamp": "2026-12-25T13:26:00.592192+00:00",
       "new_signals": 2,
       "total_signals": 1579
+    },
+    {
+      "timestamp": "2026-12-25T22:38:52.394266+00:00",
+      "new_signals": 6,
+      "total_signals": 1585
     }
   ]
 }
