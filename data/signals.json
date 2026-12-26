@@ -14264,6 +14264,15 @@
       "pub_date": "Tue, 10 Aug 2021 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-25T22:38:52.394266+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Joint and several customs debt is devastating Polish logistics. Customs agencies and carriers are on the brink of bankruptcy. - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNX0drSjRCNHBHVHhZbEtBeEE5SWo0TUZhNW5pSkI5TW80STR2MGJXU3I5UXlBSWlnUGhpQV9MUnlWVzAxMkM5cS1UY3JyYzNoeF9NN0wzVzAzVlBOSDVHb2tCbWlXNWpRVlJNMmFmb1U3ZHYyRmZRR3ZuN0M0emprdmxraGt3Z2g4OURKMk8zX043ak9uS3k1LVZMZndMUnVYV05zT1dHYktwY0NCNV9HQkhZX2xmVlhXbTgyam9iSU5BX3JWQnZWMUtzNHJVZEFQS3pab0pKc3FHTXBUWjlJdlRIY3k1UmZoUFE?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Wed, 14 Oct 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-26T05:24:04.907949+00:00"
     }
   ],
   "runs": [
@@ -15736,6 +15745,11 @@
       "timestamp": "2026-12-25T22:38:52.394266+00:00",
       "new_signals": 6,
       "total_signals": 1585
+    },
+    {
+      "timestamp": "2026-12-26T05:24:04.907949+00:00",
+      "new_signals": 1,
+      "total_signals": 1586
     }
   ]
 }
