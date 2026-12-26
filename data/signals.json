@@ -14273,6 +14273,15 @@
       "pub_date": "Wed, 14 Oct 2026 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-26T05:24:04.907949+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Cargo theft is costing everyone — including consumers - Marketplace.org",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6aDJLNXV5UU9LS29xZ0dybFRuc3ZfSzlMdTI1emgxUTE1cXcwLVNxdjFEQnJfaHF6Wnh1OC1GY0lDb3otaG1sbkpNX3dsakF6M09nTkZZVUtUUlJXWF9kajd5ZWw0eUF2WUZtWEtOU2YyYzIyOXl2alN5WUZlTXM?oc=5",
+      "source": "Marketplace.org",
+      "pub_date": "Wed, 04 Feb 2026 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-26T12:44:05.317195+00:00"
     }
   ],
   "runs": [
@@ -15750,6 +15759,11 @@
       "timestamp": "2026-12-26T05:24:04.907949+00:00",
       "new_signals": 1,
       "total_signals": 1586
+    },
+    {
+      "timestamp": "2026-12-26T12:44:05.317195+00:00",
+      "new_signals": 1,
+      "total_signals": 1587
     }
   ]
 }
