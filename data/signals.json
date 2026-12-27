@@ -14291,6 +14291,15 @@
       "pub_date": "Thu, 07 May 2026 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-27T05:10:26.216074+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Lieferkettensorgfaltspflichtengesetz und Betriebsrat: Neue Unterrichtungspflichten und Mitbestimmungsrechte - Expertenforum Arbeitsrecht",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVlMRG53R0gzY3lmZzFDX3pBekhfV0U3OFhLSFFpR0RyelVsQmpiY0NRUjJGb0FDejJmRXo3OXJVU1VVY0RNQS1sTjRTSEw4RW9adGhpNG5MWV9SQy0yeVUteDdMRV9wb012YXFDUjFHRlZHX3YxSy1Vd3A2Szk4aUNpb0pmOXM?oc=5",
+      "source": "Expertenforum Arbeitsrecht",
+      "pub_date": "Thu, 01 Jul 2021 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-27T22:00:15.072957+00:00"
     }
   ],
   "runs": [
@@ -15778,6 +15787,11 @@
       "timestamp": "2026-12-27T05:10:26.216074+00:00",
       "new_signals": 1,
       "total_signals": 1588
+    },
+    {
+      "timestamp": "2026-12-27T22:00:15.072957+00:00",
+      "new_signals": 1,
+      "total_signals": 1589
     }
   ]
 }
