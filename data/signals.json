@@ -14282,6 +14282,15 @@
       "pub_date": "Wed, 04 Feb 2026 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-26T12:44:05.317195+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Nach drei Streiktagen erkämpfen sich die Mitarbeiter hohe Abfindungen - Merkur.de",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcm5xeFhIczBoQlVvYU5tRHp5V0hXU1FzYS05M2Q1YmpqRVJPU0lYRlEyck13N01RQlRVaXpLMmU5aGJrbGxiV3U0VjdnTlRIRWpEcURRUTlSRnc5Z191WEhRYkt2WXFwb1dDQ0taOFRkSkZxQ0w3Y3FBZ093eHBCMl9mNlM1NjVDc1dGSFg2UXRWZE1iU0tNZzRiYVdZTVh1YVBmdjMxNl9zNlZHRmhKb3pwU05rRUpQbWkyWmhRREsxX0xpRkFYZkVZRTdvSDE2Z05WMXp3?oc=5",
+      "source": "Merkur.de",
+      "pub_date": "Thu, 07 May 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-27T05:10:26.216074+00:00"
     }
   ],
   "runs": [
@@ -15764,6 +15773,11 @@
       "timestamp": "2026-12-26T12:44:05.317195+00:00",
       "new_signals": 1,
       "total_signals": 1587
+    },
+    {
+      "timestamp": "2026-12-27T05:10:26.216074+00:00",
+      "new_signals": 1,
+      "total_signals": 1588
     }
   ]
 }
