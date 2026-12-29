@@ -14534,6 +14534,51 @@
       "pub_date": "Tue, 12 Mar 2024 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-29T01:39:21.979596+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Germany, the epicenter of bankruptcy in Europe: every third major bankruptcy in the region comes from beyond the Oder River - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZzNMbEMwdko5SDlUUENFOTZHY185S2szZkdjdzI2dERkandTYkUtelpjRG9qVXp1NUdsNGZ5YThZNmUzRkgwbmFSeWRxRnV3em5qTk1pLXZRQ1hJMEt6LTNvXzZXT2pmMFpKLUh0ZXc5Y0pfdXh3TDhsLU1HWEt2UUk5T1RNMWUyZ0ViUktEemk2VXBHcGhRMDkyMi1iTlVIQTVyMmpSNG5MX25jb1NsbUJHOFN1dGtETXpPLUdjZXZfM2U2ZmtvaXpRZUQtV19Md2c4TVdKNlJHTVJueHQwaXZac1VtQmttMDUwUw?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-29T14:48:16.260833+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Logistics insolvencies in 2026: what Germany’s wave means for Europe - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PQkh0VTZpZWZ2UWo0S1BaV2lnZkYzSEszVFBrU0FmOXpGOEM4Y2dyX2ZrX3BQZFVackhnOUhNZ2xMaHVZaHdIemNvcjRvendzT2NIWDdDMzJKVlFhWGpKX2ZGd3hfRHdpbThZWVhlSTFBYVpjQkJj?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Mon, 28 Dec 2026 09:01:54 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-29T14:48:16.260833+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTTZ5dzJDazJKT1dVdUlWRFpGUGVISmlFdUJtb0pBNFlQbVV0RDMyQTZtMzFGQnRFZF9wVHFJRzRUU2o0Z3hCQ3RWWmFpRE5YTXZsdUVMbmQyNnhHYlhlQVNOVFZEOVdNWGtESkVWRDJOS244VDkxMkZPSmRZMkptYTdSdFhYMjV6emNNX0dyV0szbVQxNnJtXzFRa0tRQnNBQ0ktaTln?oc=5",
+      "source": "Yahoo Finance",
+      "pub_date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-29T14:48:16.260833+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Marken Operational Update: Nationwide Strike at German Airports - Marken.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlY4ZWJmTmNaSWNuMjZCNjBkY3BvQUNRQzBSV2JyeWlla0oxMzN0OHV6dmJSaHhRU0ZlRS1aZWg2aVRhU3Q5WTlrODJleE40cnY3WXpnaGl5dlRXeFN3aUNfS3dldTZqTzN2ajMyOXppZklWZUp5Nmk5NzVsUFMyc0g0ZVUwZFN2SW1GWm5iQ09sc25S?oc=5",
+      "source": "Marken.",
+      "pub_date": "Tue, 31 Mar 2026 20:50:50 GMT",
+      "severity": "high",
+      "found_at": "2026-12-29T14:48:16.260833+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Lufthansa cargo shipments slowed by ground staff strike in Germany - FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZWp3bkpIQnlISzItTVR5M1JINFhfWWI5ZXZBaWstU2FNMzdNYzlBZExlRXhfSnlYejFac080VW55VWowbWJIR0tUbTF6VU94RUJlZzYxQ2xRT21ZWXlsNTE3YlU4ejRWcmpkTjI2WG16ZzRpYTNUUm43aWNsOElLcXI2MkQ0ZVpFM00teUdLR2FLbXZtenExY1JaU0ZTQ3lMR2c?oc=5",
+      "source": "FreightWaves",
+      "pub_date": "Wed, 27 Jul 2022 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-29T14:48:16.260833+00:00"
     }
   ],
   "runs": [
@@ -16036,6 +16081,11 @@
       "timestamp": "2026-12-29T01:39:21.979596+00:00",
       "new_signals": 1,
       "total_signals": 1615
+    },
+    {
+      "timestamp": "2026-12-29T14:48:16.260833+00:00",
+      "new_signals": 5,
+      "total_signals": 1620
     }
   ]
 }
