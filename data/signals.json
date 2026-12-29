@@ -14525,6 +14525,15 @@
       "pub_date": "Sat, 25 Mar 2023 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-28T16:00:26.726297+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Germany to be paralyzed by rail strike again - RAILMARKET.com",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObXhUZHV5V1Y2UXBZemRRVUNTYXVPaTRmRUcyQVpaUnpZckZ5YnJBR0hQcGNUOVVpUkJlSHJqcV9KNmhES2dabElLMjFXT1RQZDZKMEdWRnVNTjc1OXN5TmtFWjZsMVpYVFhTcE9kVTNyTm9reVJpUHd0NDNSMXRaSloxZmFKcHRiYlZ3X2hfM05OU3VyUmwwbDZYa3FGT2VsSHQ5TTM3Zm1ULVpJZC1PNWhkQ08yOU16LTZ0bk1ZeWQ3QXlSaEVsanROZTg?oc=5",
+      "source": "RAILMARKET.com",
+      "pub_date": "Tue, 12 Mar 2024 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-29T01:39:21.979596+00:00"
     }
   ],
   "runs": [
@@ -16022,6 +16031,11 @@
       "timestamp": "2026-12-28T16:00:26.726297+00:00",
       "new_signals": 25,
       "total_signals": 1614
+    },
+    {
+      "timestamp": "2026-12-29T01:39:21.979596+00:00",
+      "new_signals": 1,
+      "total_signals": 1615
     }
   ]
 }
