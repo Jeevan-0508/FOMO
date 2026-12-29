@@ -14579,6 +14579,15 @@
       "pub_date": "Wed, 27 Jul 2022 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-29T14:48:16.260833+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Downtime in European Factories. Automotive Giant Stellantis Halts Production - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1hV1gybWxYSmVjSFdfZU1oMTk4TjE1M09uQUlHRjBCRTBaeEpWN1Z2NnM5bVlYZ2Q4bGd4aFNwV1VxLUticVctQnJxMWxDVFVzcXdkOWVieHQzSDVXTHVj?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Thu, 25 Sep 2025 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-29T23:19:18.250260+00:00"
     }
   ],
   "runs": [
@@ -16086,6 +16095,11 @@
       "timestamp": "2026-12-29T14:48:16.260833+00:00",
       "new_signals": 5,
       "total_signals": 1620
+    },
+    {
+      "timestamp": "2026-12-29T23:19:18.250260+00:00",
+      "new_signals": 1,
+      "total_signals": 1621
     }
   ]
 }
