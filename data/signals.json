@@ -14588,6 +14588,24 @@
       "pub_date": "Thu, 25 Sep 2025 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-29T23:19:18.250260+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Cargo Theft Costs Trucking Industry Billions, ATRI Finds - Fleet Equipment Magazine",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUnVyWjRlNDRUdXBwVk5oVlBQOG9hbEhzVFdKdzNSTmxBZldRSl81Vjh0NXRPTmhLUy1PSHBtXzh5cEJRUXlmY29xYy1ieGxFd1dJai1iOWd1RGFKcV9jazkwYzRoNzBadS1nQlpBT3ZkYTNIUUlvTHpTUFFXWmVQcw?oc=5",
+      "source": "Fleet Equipment Magazine",
+      "pub_date": "Wed, 15 Oct 2025 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-30T05:46:10.059555+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Paketdienste: Verdi kündigt Warnstreiks vor Weihnachten an - verkehrsrundschau.de",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnl6eVVBWjQ2M1JkTWNwTFA0N1Fzc3U2bUhad2UwbDV0ZGJBLVhsdndDbm9lZ2VHMkpsRUFCaVF4Mkd5b1VLUk9JM01PTEZDRlZ1WW9IRGVzNUc4b25zN1N6UFAxdUpUNjlGY1pOa0IwOG9UMDRXd2NER244NHlVTXJ1c08xVEZDYWdZeTB6LWxUNVFHQjRYVVhpVlV1bkNPS2l0dlJNNkdZOG50b3VwRnpHRG9tR1lycHlnck5kc0RlVXBRNUVnbzRn?oc=5",
+      "source": "verkehrsrundschau.de",
+      "pub_date": "Wed, 18 Dec 2024 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-30T05:46:10.059555+00:00"
     }
   ],
   "runs": [
@@ -16100,6 +16118,11 @@
       "timestamp": "2026-12-29T23:19:18.250260+00:00",
       "new_signals": 1,
       "total_signals": 1621
+    },
+    {
+      "timestamp": "2026-12-30T05:46:10.059555+00:00",
+      "new_signals": 2,
+      "total_signals": 1623
     }
   ]
 }
