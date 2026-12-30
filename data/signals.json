@@ -14633,6 +14633,24 @@
       "pub_date": "Thu, 11 Jan 2024 08:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-30T13:56:02.472507+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Forto beantragt Insolvenz und sucht Investoren - Loginfo24",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMWQ2MDlCQ0pzVW0xeHJQQk5lOEpxVHNaLXlSOGp1cWh0LVhQYWRCNFdiLWVZa1FnLXBiX2xyRjhYalczSjZ0bHpyUVdJdWp0dmRHbDN2MUNWeW1MS1l2LTV2eHlTenRNa3M1NHlSRHpqbFFPUEItakpDbWh3ajBLcy1feUpLVkE?oc=5",
+      "source": "Loginfo24",
+      "pub_date": "Thu, 17 Dec 2026 09:50:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-30T23:26:41.971417+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Insolvenzwelle im Transportwesen: Europa erreicht einen 13-Jahres-Höchststand bei Insolvenzen. Was bedeutet das für Ihre Geschäftspartner? - Eurodebt.eu",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOU2haM2o5d1U4cEZpd3llUThxQzhNT0hFLXFlNHhBT0pwNC1ReGgxc0M1M2dCVGhIdkNNVEktNXJXMzVXamtTenlhOFdid1lzUFEyTmVDTlZjaEJwVG5nU1lxN1FNM3Fhb041VVZMWFVhT0ozdXRwSnByTnJkQWk5VEd0Z0FVTHpiRUZYZjQ4T0I0VHVSQzJsSUlwbUxDbVJOa21oNm9QeTByYl9YTnpRa1JqR3dzMG4zTXFNeVRoajFpdDVHNVVTa3p1aTZzamtCdUxDSERHekVRemI0V2UxaTRLdlY3VkRnd3d5bXp5Zm5KLWlKVjBYbUg1QQ?oc=5",
+      "source": "Eurodebt.eu",
+      "pub_date": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-30T23:26:41.971417+00:00"
     }
   ],
   "runs": [
@@ -16155,6 +16173,11 @@
       "timestamp": "2026-12-30T13:56:02.472507+00:00",
       "new_signals": 3,
       "total_signals": 1626
+    },
+    {
+      "timestamp": "2026-12-30T23:26:41.971417+00:00",
+      "new_signals": 2,
+      "total_signals": 1628
     }
   ]
 }
