@@ -14606,6 +14606,33 @@
       "pub_date": "Wed, 18 Dec 2024 08:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-30T05:46:10.059555+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Cybercriminals exploit remote tools to steal global cargo worth USD $34 billion - SecurityBrief Australia",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR013SVFMZWJETWloUU1hOUR1SlFNMEZfT29SVUw1Y1B0djBVOUczYW5Gc0NiZVJLNmYwbzF3cmVZTDBnYUd6aEJZbnJGNWs5OG56VXFLN1dnX1lRTnJfMWpwVzlDOWpwdldnUlI3Wkx1NVZPUW1rTzMwU1RMbHNYMUt6QjdJaUc2amgxYkVmUXVVU25Nc0RuSEpTQVcwZTJDX3l6OHpZMlJ0LXRLZ3FxQ3ZtOA?oc=5",
+      "source": "SecurityBrief Australia",
+      "pub_date": "Wed, 05 Nov 2025 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2026-12-30T13:56:02.472507+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Hub Group Investigation Hits Retail Logistics Sector - Grocery Trade News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTWNzbG92UjBqbm0zaHYwOUxnRFROdmRTcTk2NzFzTjFQX1FpMFFRSDRqUzVOU29KOUVxT01QejBsTFFrRTJNLTNFa3VXMU5DSWxNbFVaQUtIeGRUSDFtV0ZJQW0zLVFKa3FsMi0zOGZFTmswRkVmMUxkNjZNUlFZa0V2RQ?oc=5",
+      "source": "Grocery Trade News",
+      "pub_date": "Mon, 18 May 2026 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-30T13:56:02.472507+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Red Sea Disruption Forces Tesla to Suspend Production in Germany - The Maritime Executive",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV2JyY3ZreFViblhkQ21ycW5jSUQxYlhST3Y2WlR1LTAyNUVSRktvdUJScnFLSzA3LVk2ZXAxUWZtTUhCc1phS2ZRZE5Ia3BobzVFZjJJTk5TcXNzMHpjWlFWVTBaWTF5UDN3ZlBHS0ZCdEJocFNVQ2tIREtyMU9DZUVnUGFiS1Z4WXM3Z2hhUEI4dmFXNlZlQ21QSzM0djh6Slp5SzlB?oc=5",
+      "source": "The Maritime Executive",
+      "pub_date": "Thu, 11 Jan 2024 08:00:00 GMT",
+      "severity": "medium",
+      "found_at": "2026-12-30T13:56:02.472507+00:00"
     }
   ],
   "runs": [
@@ -16123,6 +16150,11 @@
       "timestamp": "2026-12-30T05:46:10.059555+00:00",
       "new_signals": 2,
       "total_signals": 1623
+    },
+    {
+      "timestamp": "2026-12-30T13:56:02.472507+00:00",
+      "new_signals": 3,
+      "total_signals": 1626
     }
   ]
 }
