@@ -14651,6 +14651,15 @@
       "pub_date": "Fri, 30 Oct 2026 07:00:00 GMT",
       "severity": "high",
       "found_at": "2026-12-30T23:26:41.971417+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "Invitation: Webinar “European due diligence legislation & the role of the German Council Presidency” - Thu 11/6, 15:30 - 17 CEST - Sven Giegold",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBNExaVkVfSWsxV1JiVmswY0h1dm15SDlLdjlVaGs3TjNiSmxtZng2UFVzTTVIQ3lNTnFqZmV3RzRnOW1iQlZwNVFaSEVHU3U1cGJFczNmbTZnR0p4SUE?oc=5",
+      "source": "Sven Giegold",
+      "pub_date": "Fri, 19 Jun 2020 07:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-31T05:48:18.445475+00:00"
     }
   ],
   "runs": [
@@ -16178,6 +16187,11 @@
       "timestamp": "2026-12-30T23:26:41.971417+00:00",
       "new_signals": 2,
       "total_signals": 1628
+    },
+    {
+      "timestamp": "2026-12-31T05:48:18.445475+00:00",
+      "new_signals": 1,
+      "total_signals": 1629
     }
   ]
 }
