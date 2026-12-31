@@ -14669,6 +14669,15 @@
       "pub_date": "Thu, 03 Mar 2022 08:00:00 GMT",
       "severity": "medium",
       "found_at": "2026-12-31T14:10:58.095788+00:00"
+    },
+    {
+      "category": "Regulatory / Compliance Risk",
+      "title": "German Steel Giant Imports Tin From Mining Company Under Investigation for Polluting Indigenous Land in the Amazon - Pulitzer Center",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUF9ILTMyYnIxQ2hfMjVqaDZYMGk2UExwdDFqN1hiR0lGSkhaN3FCZFllUzktZ0ZqbDI1MlhwQzhQTXR5RkJuVmkzdFVhaEpBWkZ1VGszTnZKcjRKY285TWFpdUJUSi16RktPQW9VaUlqR3BHMXdzdUU2eFpFQ19mdVdqT2JNaE1YaDRBMUJkYjNwSEZnUlN3Wm9OaTZhYll0QUxzWFNKb29leEtDMllnVmhodmVEdjRrVFhYMVBhMEd4d3JP?oc=5",
+      "source": "Pulitzer Center",
+      "pub_date": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "severity": "low",
+      "found_at": "2026-12-31T23:19:47.415664+00:00"
     }
   ],
   "runs": [
@@ -16206,6 +16215,11 @@
       "timestamp": "2026-12-31T14:10:58.095788+00:00",
       "new_signals": 1,
       "total_signals": 1630
+    },
+    {
+      "timestamp": "2026-12-31T23:19:47.415664+00:00",
+      "new_signals": 1,
+      "total_signals": 1631
     }
   ]
 }
