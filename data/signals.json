@@ -14678,6 +14678,24 @@
       "pub_date": "Wed, 16 Dec 2026 08:00:00 GMT",
       "severity": "low",
       "found_at": "2026-12-31T23:19:47.415664+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Rising UK freight crime prompts conference on cargo theft - Motor Transport",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNel9NLURqeGJFMFFaX0tCN2FrSERTMnctemVwQUdMNlBSTmNFdjQ2VERiRjVaZTFKbkpKQy1Ob18tUDcyNjhHSkVEOFRXaVRrNmEwckVkWWx2QS1yRGdXY3VKdmJsYVN5MEFCd1BuMndVUVp6Z0ZzUDBkbzUtR3NfS3k5ZE04YkdPUnhXbEN3bkdwalQ1eHhram1xRldRclN2NUhzQW5menZHN3V5cWl3Nk5CQk8?oc=5",
+      "source": "Motor Transport",
+      "pub_date": "Tue, 04 Aug 2026 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2027-01-01T19:39:27.262471+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "Five Splendid Drinks Companies in Chemnitz File for Insolvency - Vinetur",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcExnVTQ2Q3ptZVV1RHhPemNqdFhnNi15M1djcFFYcDBzM3dURVdTN2VYTDBqdEVtTEd2ejdRN2VWVE1qV2NYdW41ZFFTMk1qV1diazkyZnhwbGxZblFBazVmSG50XzF1T1l2OE5ycFNiak82MlIzWGgxX21EV1k3czhjT2dsMHJBMmUybHJYT2xvYk5kNWZ2eW9DWGR1Q2ZpdlkxM1VMQlc1TXlOMWfSAbMBQVVfeXFMTXpqUzFCS3F5bW8tNzBDcUhpenVqa09kZmxjLTZJNF9vSnJsdXptWi0xTjFnaW9UelBPZWZDT2dyVGlfNnRydzlvVmkyWjFkM3ZKY3ItZzZiWFNCZC1LTktVUHJaNU1wc1JDOHE0VUN3RGI4NEVzTHlxaWwwNnhsUVZmOU9RWERWaVRQeGh4aWZoa1VyWkFvelAxQlRSazVSbU5HMUwzdXBTUTR1ZHZITkNoQW8?oc=5",
+      "source": "Vinetur",
+      "pub_date": "Thu, 31 Dec 2026 14:59:19 GMT",
+      "severity": "medium",
+      "found_at": "2027-01-01T19:39:27.262471+00:00"
     }
   ],
   "runs": [
@@ -16220,6 +16238,11 @@
       "timestamp": "2026-12-31T23:19:47.415664+00:00",
       "new_signals": 1,
       "total_signals": 1631
+    },
+    {
+      "timestamp": "2027-01-01T19:39:27.262471+00:00",
+      "new_signals": 2,
+      "total_signals": 1633
     }
   ]
 }
