@@ -14705,6 +14705,24 @@
       "pub_date": "Wed, 17 Sep 2025 07:00:00 GMT",
       "severity": "high",
       "found_at": "2027-01-02T05:38:23.683953+00:00"
+    },
+    {
+      "category": "Cargo Theft",
+      "title": "Shift to High-Value Targets Reported in Q3 2025 Cargo Theft Trends - Fleet Equipment Magazine",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4eTdTUjdMeDF2M09fRzVhUWhKTDJTOTg0WTA5RVEyZ1E4REJScnhBM3R0OG9SRlM1RnRZbDFVd2xwT1NuQi1ZWnJFcm5UMlZsVWFkNGswUklQT3ZVU3JNRXh3NzdPWXB4RXd3aDhR?oc=5",
+      "source": "Fleet Equipment Magazine",
+      "pub_date": "Wed, 19 Nov 2025 08:00:00 GMT",
+      "severity": "high",
+      "found_at": "2027-01-02T13:21:12.809026+00:00"
+    },
+    {
+      "category": "Operational Disruption",
+      "title": "Logistikdienstleistungen: Streik bei Geldtransporten verlängert - Logistik Heute",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZlBJblZrZ3lIS1U5Y1c1aGxNTUE3cDMwVXRUTFI1cnRaYlJydWJNaXhGZ2ctbWh5X0J0RW93WnFMc0VMcEVsOV9QcnFBNXpZSkIzUDd5MzhHTEZvWjFONlBMOGlSUlNMaGJvNmpkX3FmZm9fQktPa3dzTl9iblpPZnY0MFR6UFZZeXlNSWJsR3BBeVFvQVRkbGhSdUJZX05Rbzl3aFdpOWdTQQ?oc=5",
+      "source": "Logistik Heute",
+      "pub_date": "Mon, 30 Sep 2024 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2027-01-02T13:21:12.809026+00:00"
     }
   ],
   "runs": [
@@ -16257,6 +16275,11 @@
       "timestamp": "2027-01-02T05:38:23.683953+00:00",
       "new_signals": 1,
       "total_signals": 1634
+    },
+    {
+      "timestamp": "2027-01-02T13:21:12.809026+00:00",
+      "new_signals": 2,
+      "total_signals": 1636
     }
   ]
 }
