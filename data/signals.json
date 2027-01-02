@@ -14696,6 +14696,15 @@
       "pub_date": "Thu, 31 Dec 2026 14:59:19 GMT",
       "severity": "medium",
       "found_at": "2027-01-01T19:39:27.262471+00:00"
+    },
+    {
+      "category": "Corporate Insolvency",
+      "title": "France freight crisis: 10 firms collapse a day - Trans.INFO",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByRjRqUjMtVFFQemEzUnV2RVVIMERpczRRQVM4ajRCUHVTVjZCWEx3ZmZjaFRiekpuODJ2djhJMVpjeVNuMXZkRVBZN0NpdE5PRHdUWWtHdTZqUQ?oc=5",
+      "source": "Trans.INFO",
+      "pub_date": "Wed, 17 Sep 2025 07:00:00 GMT",
+      "severity": "high",
+      "found_at": "2027-01-02T05:38:23.683953+00:00"
     }
   ],
   "runs": [
@@ -16243,6 +16252,11 @@
       "timestamp": "2027-01-01T19:39:27.262471+00:00",
       "new_signals": 2,
       "total_signals": 1633
+    },
+    {
+      "timestamp": "2027-01-02T05:38:23.683953+00:00",
+      "new_signals": 1,
+      "total_signals": 1634
     }
   ]
 }
